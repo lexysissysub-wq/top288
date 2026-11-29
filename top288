@@ -66548,3 +66548,1571 @@ http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/42857/hls/pl.m3u8
 http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/62183/hls/pl.m3u8
 
 
+
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP INFO FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-info-pl.png" group-title="Lengyelország",TVP INFO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750970.m3u8
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP INFO HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-info-pl.png" group-title="Lengyelország",TVP INFO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750969.m3u8
+#EXTINF:-1 tvg-id="TVP1.pl" tvg-name="TVP 1 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp1-hd-pl.png" group-title="Lengyelország",TVP 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750978.m3u8
+#EXTINF:-1 tvg-id="TVP1.pl" tvg-name="TVP 1 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp1-hd-pl.png" group-title="Lengyelország",TVP 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750977.m3u8
+#EXTINF:-1 tvg-id="TVP.pl" tvg-name="TVP FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-hd-pl.png" group-title="Lengyelország",TVP FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750972.m3u8
+#EXTINF:-1 tvg-id="TVP.pl" tvg-name="TVP HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-hd-pl.png" group-title="Lengyelország",TVP HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750971.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl" tvg-name="TVP 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp2-hd-pl.png" group-title="Lengyelország",TVP 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750976.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl" tvg-name="TVP 2 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp2-hd-pl.png" group-title="Lengyelország",TVP 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750975.m3u8
+#EXTINF:-1 tvg-id="TVP3.pl" tvg-name="TVP 3 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp3-pl.png" group-title="Lengyelország",TVP 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750974.m3u8
+#EXTINF:-1 tvg-id="TVP3.pl" tvg-name="TVP 3 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp3-pl.png" group-title="Lengyelország",TVP 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750973.m3u8
+#EXTINF:-1 tvg-id="TV4.pl" tvg-name="TV4 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-4k-pl.png" group-title="Lengyelország",TV4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750996.m3u8
+#EXTINF:-1 tvg-id="TV4.pl" tvg-name="TV4 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-4k-pl.png" group-title="Lengyelország",TV4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750995.m3u8
+#EXTINF:-1 tvg-id="TVTrwam.pl" tvg-name="TV TRWAM" tvg-logo="https://www.logolarimiz.com/europa/poland/trwam-pl.png" group-title="Lengyelország",TV TRWAM
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750961.m3u8
+#EXTINF:-1 tvg-id="TVPKultura.pl" tvg-name="TVP KULTURA" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-kultura-pl.png" group-title="Lengyelország",TVP KULTURA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750968.m3u8
+#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP POLONIA FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-polonia-pl.png" group-title="Lengyelország",TVP POLONIA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750967.m3u8
+#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP POLONIA HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-polonia-pl.png" group-title="Lengyelország",TVP POLONIA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750966.m3u8
+#EXTINF:-1 tvg-id="TVPRozrywka.pl" tvg-name="TVP ROZRYWKA HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvp-rozrywka-pl.png" group-title="Lengyelország",TVP ROZRYWKA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750965.m3u8
+#EXTINF:-1 tvg-id="TTV.pl" tvg-name="TTV FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/ttv-pl.png" group-title="Lengyelország",TTV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750998.m3u8
+#EXTINF:-1 tvg-id="TTV.pl" tvg-name="TTV HD" tvg-logo="https://www.logolarimiz.com/europa/poland/ttv-pl.png" group-title="Lengyelország",TTV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750997.m3u8
+#EXTINF:-1 tvg-id="TV6.pl" tvg-name="TV6 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-pl.png" group-title="Lengyelország",TV6 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750994.m3u8
+#EXTINF:-1 tvg-id="TV6.pl" tvg-name="TV6 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-pl.png" group-title="Lengyelország",TV6 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750993.m3u8
+#EXTINF:-1 tvg-id="TVN7.pl" tvg-name="TVN 7 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn7-hd-pl.png" group-title="Lengyelország",TVN 7 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750992.m3u8
+#EXTINF:-1 tvg-id="TVN7.pl" tvg-name="TVN 7 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn7-hd-pl.png" group-title="Lengyelország",TVN 7 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750991.m3u8
+#EXTINF:-1 tvg-id="TVN24BiS.pl" tvg-name="TVN24 BIS FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn24-bis-pl.png" group-title="Lengyelország",TVN24 BIS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750990.m3u8
+#EXTINF:-1 tvg-id="TVN24BiS.pl" tvg-name="TVN24 BIS HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn24-bis-pl.png" group-title="Lengyelország",TVN24 BIS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750989.m3u8
+#EXTINF:-1 tvg-id="TVN24.pl" tvg-name="TVN 24 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn24-pl.png" group-title="Lengyelország",TVN 24 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750988.m3u8
+#EXTINF:-1 tvg-id="TVN24.pl" tvg-name="TVN 24 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn24-pl.png" group-title="Lengyelország",TVN 24 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750987.m3u8
+#EXTINF:-1 tvg-id="TVNFabula.pl" tvg-name="TVN FABULA FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-fabula-pl.png" group-title="Lengyelország",TVN FABULA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750986.m3u8
+#EXTINF:-1 tvg-id="TVNFabula.pl" tvg-name="TVN FABULA HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-fabula-pl.png" group-title="Lengyelország",TVN FABULA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750985.m3u8
+#EXTINF:-1 tvg-id="TVN.pl" tvg-name="TVN FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-pl.png" group-title="Lengyelország",TVN FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750984.m3u8
+#EXTINF:-1 tvg-id="TVN.pl" tvg-name="TVN HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-pl.png" group-title="Lengyelország",TVN HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750983.m3u8
+#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-name="TVN STYLE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-style-pl.png" group-title="Lengyelország",TVN STYLE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750982.m3u8
+#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-name="TVN STYLE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-style-pl.png" group-title="Lengyelország",TVN STYLE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750981.m3u8
+#EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-name="TVN TURBO FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-turbo-pl.png" group-title="Lengyelország",TVN TURBO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750980.m3u8
+#EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-name="TVN TURBO HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvn-turbo-pl.png" group-title="Lengyelország",TVN TURBO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750979.m3u8
+#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV REPUBLIKA" tvg-logo="https://www.logolarimiz.com/europa/poland/tv-republika-pl.png" group-title="Lengyelország",TV REPUBLIKA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750964.m3u8
+#EXTINF:-1 tvg-id="TVS.pl" tvg-name="TVS FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvs-pl.png" group-title="Lengyelország",TVS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750963.m3u8
+#EXTINF:-1 tvg-id="FokusTV.pl" tvg-name="FOKUS TV FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/fokus-tv-pl.png" group-title="Lengyelország",FOKUS TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751030.m3u8
+#EXTINF:-1 tvg-id="Novelas+.pl" tvg-name="NOVELAS+ FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/novelas-plus-pl.png" group-title="Lengyelország",NOVELAS+ FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751029.m3u8
+#EXTINF:-1 tvg-id="Novelas+.pl" tvg-name="NOVELAS+ HD" tvg-logo="https://www.logolarimiz.com/europa/poland/novelas-plus-pl.png" group-title="Lengyelország",NOVELAS+ HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751028.m3u8
+#EXTINF:-1 tvg-id="Novelatv.pl" tvg-name="NOVELA TV" tvg-logo="https://www.logolarimiz.com/europa/poland/novelas-plus-pl.png" group-title="Lengyelország",NOVELA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751027.m3u8
+#EXTINF:-1 tvg-id="Polsat2.pl" tvg-name="POLSAT 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-2-pl.png" group-title="Lengyelország",POLSAT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751026.m3u8
+#EXTINF:-1 tvg-id="Polsat2.pl" tvg-name="POLSAT 2 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-2-pl.png" group-title="Lengyelország",POLSAT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751025.m3u8
+#EXTINF:-1 tvg-id="PolsatCafe.pl" tvg-name="POLSAT CAFE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-cafe-pl.png" group-title="Lengyelország",POLSAT CAFE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751024.m3u8
+#EXTINF:-1 tvg-id="PolsatCafe.pl" tvg-name="POLSAT CAFE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-cafe-pl.png" group-title="Lengyelország",POLSAT CAFE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751023.m3u8
+#EXTINF:-1 tvg-id="Polsat.pl" tvg-name="POLSAT FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-pl.png" group-title="Lengyelország",POLSAT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751022.m3u8
+#EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="POLSAT GAMES FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-games-pl.png" group-title="Lengyelország",POLSAT GAMES FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751021.m3u8
+#EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="POLSAT GAMES HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-games-pl.png" group-title="Lengyelország",POLSAT GAMES HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751020.m3u8
+#EXTINF:-1 tvg-id="Polsat.pl" tvg-name="POLSAT HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-pl.png" group-title="Lengyelország",POLSAT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751019.m3u8
+#EXTINF:-1 tvg-id="PolsatNews2.pl" tvg-name="POLSAT NEWS 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news2-pl.png" group-title="Lengyelország",POLSAT NEWS 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751018.m3u8
+#EXTINF:-1 tvg-id="PolsatNews2.pl" tvg-name="POLSAT NEWS 2 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news2-pl.png" group-title="Lengyelország",POLSAT NEWS 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751017.m3u8
+#EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="POLSAT NEWS FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news-pl.png" group-title="Lengyelország",POLSAT NEWS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751016.m3u8
+#EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="POLSAT NEWS HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news-pl.png" group-title="Lengyelország",POLSAT NEWS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751015.m3u8
+#EXTINF:-1 tvg-id="PolsatPlay.pl" tvg-name="POLSAT PLAY FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-play-pl.png" group-title="Lengyelország",POLSAT PLAY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751014.m3u8
+#EXTINF:-1 tvg-id="PolsatPlay.pl" tvg-name="POLSAT PLAY HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-play-pl.png" group-title="Lengyelország",POLSAT PLAY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751013.m3u8
+#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="POLSAT RODZINA FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-rodzina-pl.png" group-title="Lengyelország",POLSAT RODZINA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751012.m3u8
+#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="POLSAT RODZINA HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-rodzina-pl.png" group-title="Lengyelország",POLSAT RODZINA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751011.m3u8
+#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="POLSAT SERIALE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-seriale-pl.png" group-title="Lengyelország",POLSAT SERIALE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751010.m3u8
+#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="POLSAT SERIALE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-seriale-pl.png" group-title="Lengyelország",POLSAT SERIALE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751009.m3u8
+#EXTINF:-1 tvg-id="PULS2.pl" tvg-name="PULS 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/puls2-pl.png" group-title="Lengyelország",PULS 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751008.m3u8
+#EXTINF:-1 tvg-id="PULS2.pl" tvg-name="PULS 2 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/puls2-pl.png" group-title="Lengyelország",PULS 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751007.m3u8
+#EXTINF:-1 tvg-id="TVPuls.pl" tvg-name="PULS FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/tv-puls-pl.png" group-title="Lengyelország",PULS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751006.m3u8
+#EXTINF:-1 tvg-id="TVPuls.pl" tvg-name="PULS HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tv-puls-pl.png" group-title="Lengyelország",PULS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751005.m3u8
+#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="ROMANCE TV FHD" tvg-logo="https://i.ibb.co/jkMrvSYR/romance-tv-hd-de.png" group-title="Lengyelország",ROMANCE TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751004.m3u8
+#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="ROMANCE TV HD" tvg-logo="https://i.ibb.co/jkMrvSYR/romance-tv-hd-de.png" group-title="Lengyelország",ROMANCE TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751003.m3u8
+#EXTINF:-1 tvg-id="STOPKLATKA.pl" tvg-name="STOPKLATKA TV" tvg-logo="https://www.logolarimiz.com/europa/poland/stopklatka-pl.png" group-title="Lengyelország",STOPKLATKA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751002.m3u8
+#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="SUPER POLSAT FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/super-polsat-pl.png" group-title="Lengyelország",SUPER POLSAT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751001.m3u8
+#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="SUPER POLSAT HD" tvg-logo="https://www.logolarimiz.com/europa/poland/super-polsat-pl.png" group-title="Lengyelország",SUPER POLSAT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/751000.m3u8
+#EXTINF:-1 tvg-id="Tele5.pl" tvg-name="TELE 5" tvg-logo="https://www.logolarimiz.com/europa/poland/tele5-pl.png" group-title="Lengyelország",TELE 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750999.m3u8
+#EXTINF:-1 tvg-id="TVS.pl" tvg-name="TVS HD" tvg-logo="https://www.logolarimiz.com/europa/poland/tvs-pl.png" group-title="Lengyelország",TVS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750962.m3u8
+#EXTINF:-1 tvg-id="WP.pl" tvg-name="WP HD" tvg-logo="https://www.logolarimiz.com/europa/poland/wp-pl.png" group-title="Lengyelország",WP HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750960.m3u8
+#EXTINF:-1 tvg-id="wPolsce.pl.pl" tvg-name="WPOLSCE" tvg-logo="https://www.logolarimiz.com/europa/poland/wp-pl.png" group-title="Lengyelország",WPOLSCE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750959.m3u8
+#EXTINF:-1 tvg-id="ZOOMTV.pl" tvg-name="ZOOM TV" tvg-logo="https://www.logolarimiz.com/europa/poland/zoom-tv-pl.png" group-title="Lengyelország",ZOOM TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/750958.m3u8
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="?TVP INFO HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVP_Info_logo.png" group-title="Lengyelország",?TVP INFO HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687412.m3u8
+#EXTINF:-1 tvg-id="TVP.pl" tvg-name="?TVP HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/tvphd.png" group-title="Lengyelország",?TVP HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687411.m3u8
+#EXTINF:-1 tvg-id="TVP1.pl" tvg-name="?TVP 1 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Tvp1_hd.png" group-title="Lengyelország",?TVP 1 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687410.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl" tvg-name="?TVP 2 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Tvp2_hd.png" group-title="Lengyelország",?TVP 2 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687409.m3u8
+#EXTINF:-1 tvg-id="TVP3.pl" tvg-name="?TVP 3 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVP3_logo.png" group-title="Lengyelország",?TVP 3 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687408.m3u8
+#EXTINF:-1 tvg-id="TV4.pl" tvg-name="?TV4 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TV_4_HD.png" group-title="Lengyelország",?TV4 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687407.m3u8
+#EXTINF:-1 tvg-id="TVN.pl" tvg-name="?TVN HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVN_HD.png" group-title="Lengyelország",?TVN HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687406.m3u8
+#EXTINF:-1 tvg-id="Polsat.pl" tvg-name="?POLSAT HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsathd.png" group-title="Lengyelország",?POLSAT HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687405.m3u8
+#EXTINF:-1 tvg-id="Polsat2.pl" tvg-name="?POLSAT 2 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_2.png" group-title="Lengyelország",?POLSAT 2 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687404.m3u8
+#EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="?POLSAT NEWS HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_News.png" group-title="Lengyelország",?POLSAT NEWS HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687403.m3u8
+#EXTINF:-1 tvg-id="PolsatNews2.pl" tvg-name="?POLSAT NEWS 2 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_News_2.png" group-title="Lengyelország",?POLSAT NEWS 2 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687402.m3u8
+#EXTINF:-1 tvg-id="TVN24.pl" tvg-name="?TVN 24 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/tvn-24-hd-min.png" group-title="Lengyelország",?TVN 24 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687401.m3u8
+#EXTINF:-1 tvg-id="TTV.pl" tvg-name="?TTV HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TTV-HD-min.png" group-title="Lengyelország",?TTV HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687400.m3u8
+#EXTINF:-1 tvg-id="Novelas+.pl" tvg-name="?NOVELAS+ HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/NovelasPlus.png" group-title="Lengyelország",?NOVELAS+ HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687399.m3u8
+#EXTINF:-1 tvg-id="TVN24BiS.pl" tvg-name="TVN 24 BIS HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/tvn24-bis-hd.png" group-title="Lengyelország",TVN 24 BIS HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687398.m3u8
+#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="SUPER POLSAT HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Super_Polsat.png" group-title="Lengyelország",SUPER POLSAT HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687397.m3u8
+#EXTINF:-1 tvg-id="PolsatPlay.pl" tvg-name="POLSAT PLAY HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_Play-min.png" group-title="Lengyelország",POLSAT PLAY HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687396.m3u8
+#EXTINF:-1 tvg-id="PolsatCafe.pl" tvg-name="POLSAT CAFE HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_Caf%C3%A9-min.png" group-title="Lengyelország",POLSAT CAFE HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687395.m3u8
+#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="POLSAT SERIALE HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_Seriale-min.png" group-title="Lengyelország",POLSAT SERIALE HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687394.m3u8
+#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="POLSAT RODZINA HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_Rodzina-min.png" group-title="Lengyelország",POLSAT RODZINA HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687393.m3u8
+#EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="POLSAT GAMES HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Polsat_Games-min.png" group-title="Lengyelország",POLSAT GAMES HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687392.m3u8
+#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="ROMANCE TV HEVC" tvg-logo="https://i.ibb.co/jkMrvSYR/romance-tv-hd-de.png" group-title="Lengyelország",ROMANCE TV HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687391.m3u8
+#EXTINF:-1 tvg-id="TVN7.pl" tvg-name="TVN 7 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVN7-min.png" group-title="Lengyelország",TVN 7 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687390.m3u8
+#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-name="TVN STYLE HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Tvn_Style-min.png" group-title="Lengyelország",TVN STYLE HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687389.m3u8
+#EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-name="TVN TURBO HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVN-Turbo-HD-min.png" group-title="Lengyelország",TVN TURBO HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687388.m3u8
+#EXTINF:-1 tvg-id="TVNFabula.pl" tvg-name="TVN FABULA HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/tvn-fabula-hd.png" group-title="Lengyelország",TVN FABULA HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687387.m3u8
+#EXTINF:-1 tvg-id="TV6.pl" tvg-name="TV6 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/tv-6-hd-min.png" group-title="Lengyelország",TV6 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687386.m3u8
+#EXTINF:-1 tvg-id="TVPuls.pl" tvg-name="TV PULS HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TV-Puls-min.png" group-title="Lengyelország",TV PULS HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687385.m3u8
+#EXTINF:-1 tvg-id="PULS2.pl" tvg-name="TV PULS 2 HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/Puls_2_HD-min.png" group-title="Lengyelország",TV PULS 2 HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687384.m3u8
+#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP POLONIA HEVC" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/TVP_Polonia-min.png" group-title="Lengyelország",TVP POLONIA HEVC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/687383.m3u8
+#EXTINF:-1 tvg-id="Adventure.pl" tvg-name="ADVENTURE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/adventure-hd-pl.png" group-title="Lengyelország",ADVENTURE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755896.m3u8
+#EXTINF:-1 tvg-id="Adventure.pl" tvg-name="ADVENTURE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/adventure-hd-pl.png" group-title="Lengyelország",ADVENTURE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755895.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.pl" tvg-name="ANIMAL PLANET FHD" tvg-logo="https://i.ibb.co/d062YL7M/animal-planet-de.png" group-title="Lengyelország",ANIMAL PLANET FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755894.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.pl" tvg-name="ANIMAL PLANET HD" tvg-logo="https://i.ibb.co/d062YL7M/animal-planet-de.png" group-title="Lengyelország",ANIMAL PLANET HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755893.m3u8
+#EXTINF:-1 tvg-id="BBCBrit.pl" tvg-name="BBC BRIT FHD" tvg-logo="https://tvlogo.nl/files/ch/SCANDINAVIAN/BBCBRITHD.png" group-title="Lengyelország",BBC BRIT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755892.m3u8
+#EXTINF:-1 tvg-id="BBCBrit.pl" tvg-name="BBC BRIT HD" tvg-logo="https://tvlogo.nl/files/ch/SCANDINAVIAN/BBCBRITHD.png" group-title="Lengyelország",BBC BRIT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755891.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.pl" tvg-name="BBC EARTH FHD" tvg-logo="https://i.ibb.co/kg84V50h/BBC-Earth-2023-II.png" group-title="Lengyelország",BBC EARTH FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755890.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.pl" tvg-name="BBC EARTH HD" tvg-logo="https://i.ibb.co/kg84V50h/BBC-Earth-2023-II.png" group-title="Lengyelország",BBC EARTH HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755889.m3u8
+#EXTINF:-1 tvg-id="BBCFirst.pl" tvg-name="BBC FIRST FHD" tvg-logo="https://tvlogo.nl/files/ch/HOLLANDA/BBCFIRST.png" group-title="Lengyelország",BBC FIRST FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755888.m3u8
+#EXTINF:-1 tvg-id="BBCFirst.pl" tvg-name="BBC FIRST HD" tvg-logo="https://tvlogo.nl/files/ch/HOLLANDA/BBCFIRST.png" group-title="Lengyelország",BBC FIRST HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755887.m3u8
+#EXTINF:-1 tvg-id="BBCLifestyle.pl" tvg-name="BBC LIFESTYLE FHD" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/bbc-lifestyle.png" group-title="Lengyelország",BBC LIFESTYLE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755886.m3u8
+#EXTINF:-1 tvg-id="BBCLifestyle.pl" tvg-name="BBC LIFESTYLE HD" tvg-logo="https://tvlogo.nl/files/ch/POLONYA/bbc-lifestyle.png" group-title="Lengyelország",BBC LIFESTYLE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755885.m3u8
+#EXTINF:-1 tvg-id="CANAL+DOKUMENT.pl" tvg-name="CANAL+ DOKUMENT FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-dokument-pl.png" group-title="Lengyelország",CANAL+ DOKUMENT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755884.m3u8
+#EXTINF:-1 tvg-id="CANAL+DOKUMENT.pl" tvg-name="CANAL+ DOKUMENT HD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-dokument-pl.png" group-title="Lengyelország",CANAL+ DOKUMENT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755883.m3u8
+#EXTINF:-1 tvg-id="CANAL+DOMO.pl" tvg-name="CANAL+ DOMO FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-domo-pl.png" group-title="Lengyelország",CANAL+ DOMO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755882.m3u8
+#EXTINF:-1 tvg-id="CANAL+DOMO.pl" tvg-name="CANAL+ DOMO HD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-domo-pl.png" group-title="Lengyelország",CANAL+ DOMO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755881.m3u8
+#EXTINF:-1 tvg-id="CANAL+KUCHNIA.pl" tvg-name="CANAL+ KUCHNIA FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-kuchnia-pl.png" group-title="Lengyelország",CANAL+ KUCHNIA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755880.m3u8
+#EXTINF:-1 tvg-id="CANAL+KUCHNIA.pl" tvg-name="CANAL+ KUCHNIA HD" tvg-logo="https://www.logolarimiz.com/europa/poland/canal-plus-kuchnia-pl.png" group-title="Lengyelország",CANAL+ KUCHNIA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755879.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CRIME+ INVESTIGATION FHD" tvg-logo="https://i.ibb.co/hRh8XHJ5/crime-and-investigation-hd-us.png" group-title="Lengyelország",CRIME+ INVESTIGATION FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755878.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CRIME+ INVESTIGATION HD" tvg-logo="https://i.ibb.co/hRh8XHJ5/crime-and-investigation-hd-us.png" group-title="Lengyelország",CRIME+ INVESTIGATION HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755877.m3u8
+#EXTINF:-1 tvg-id="DaVinci.pl" tvg-name="DA VINCI LEARNING FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/da-vinci-pl.png" group-title="Lengyelország",DA VINCI LEARNING FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755876.m3u8
+#EXTINF:-1 tvg-id="DaVinci.pl" tvg-name="DA VINCI LEARNING HD" tvg-logo="https://www.logolarimiz.com/europa/poland/da-vinci-pl.png" group-title="Lengyelország",DA VINCI LEARNING HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755875.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="DISCOVERY FHD" tvg-logo="https://i.ibb.co/Z6F30bVL/discovery-channel-hz-de.png" group-title="Lengyelország",DISCOVERY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755874.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="DISCOVERY HD" tvg-logo="https://i.ibb.co/Z6F30bVL/discovery-channel-hz-de.png" group-title="Lengyelország",DISCOVERY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755873.m3u8
+#EXTINF:-1 tvg-id="DiscoveryHistoria.pl" tvg-name="DISCOVERY HISTORIA" tvg-logo="https://www.logolarimiz.com/europa/poland/discovery-historia-pl.png" group-title="Lengyelország",DISCOVERY HISTORIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755872.m3u8
+#EXTINF:-1 tvg-id="DiscoveryHistoria.pl" tvg-name="DISCOVERY HISTORIA SD" tvg-logo="https://www.logolarimiz.com/europa/poland/discovery-historia-pl.png" group-title="Lengyelország",DISCOVERY HISTORIA SD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755871.m3u8
+#EXTINF:-1 tvg-id="DiscoveryLife.pl" tvg-name="DISCOVERY LIFE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/discovery-life-pl.png" group-title="Lengyelország",DISCOVERY LIFE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755870.m3u8
+#EXTINF:-1 tvg-id="DiscoveryLife.pl" tvg-name="DISCOVERY LIFE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/discovery-life-pl.png" group-title="Lengyelország",DISCOVERY LIFE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755869.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.pl" tvg-name="DISCOVERY SCIENCE FHD" tvg-logo="https://i.ibb.co/Z6NXq4x8/discovery-science-us.png" group-title="Lengyelország",DISCOVERY SCIENCE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755868.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.pl" tvg-name="DISCOVERY SCIENCE HD" tvg-logo="https://i.ibb.co/Z6NXq4x8/discovery-science-us.png" group-title="Lengyelország",DISCOVERY SCIENCE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755867.m3u8
+#EXTINF:-1 tvg-id="DTX.pl" tvg-name="DTX FHD" tvg-logo="https://epg.ovh/logo/DTX.png" group-title="Lengyelország",DTX FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755866.m3u8
+#EXTINF:-1 tvg-id="DTX.pl" tvg-name="DTX HD" tvg-logo="https://epg.ovh/logo/DTX.png" group-title="Lengyelország",DTX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755865.m3u8
+#EXTINF:-1 tvg-id="E!Entertainment.pl" tvg-name="E! ENTERTAINMENT FHD" tvg-logo="https://i.ibb.co/nXVNFHv/e-entertainment-uk.png" group-title="Lengyelország",E! ENTERTAINMENT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755864.m3u8
+#EXTINF:-1 tvg-id="E!Entertainment.pl" tvg-name="E! ENTERTAINMENT HD" tvg-logo="https://i.ibb.co/nXVNFHv/e-entertainment-uk.png" group-title="Lengyelország",E! ENTERTAINMENT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755863.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.pl" tvg-name="FOOD NETWORK FHD" tvg-logo="https://i.ibb.co/hxXj3f7W/food-network-uk.png" group-title="Lengyelország",FOOD NETWORK FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755862.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.pl" tvg-name="FOOD NETWORK HD" tvg-logo="https://i.ibb.co/hxXj3f7W/food-network-uk.png" group-title="Lengyelország",FOOD NETWORK HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755861.m3u8
+#EXTINF:-1 tvg-id="HGTV.pl" tvg-name="HGTV FHD" tvg-logo="https://i.ibb.co/60vSgtrR/hgtv-hd-de.png" group-title="Lengyelország",HGTV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755860.m3u8
+#EXTINF:-1 tvg-id="HGTV.pl" tvg-name="HGTV HD" tvg-logo="https://i.ibb.co/60vSgtrR/hgtv-hd-de.png" group-title="Lengyelország",HGTV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755859.m3u8
+#EXTINF:-1 tvg-id="HISTORY2.pl" tvg-name="HISTORY 2 FHD" tvg-logo="https://i.ibb.co/8L5JZqgM/history-channel-2-us.png" group-title="Lengyelország",HISTORY 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755858.m3u8
+#EXTINF:-1 tvg-id="HISTORY2.pl" tvg-name="HISTORY 2 HD" tvg-logo="https://i.ibb.co/8L5JZqgM/history-channel-2-us.png" group-title="Lengyelország",HISTORY 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755857.m3u8
+#EXTINF:-1 tvg-id="HISTORY.pl" tvg-name="HISTORY FHD" tvg-logo="https://i.ibb.co/4g5wKGWX/history-de.png" group-title="Lengyelország",HISTORY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755856.m3u8
+#EXTINF:-1 tvg-id="HISTORY.pl" tvg-name="HISTORY HD" tvg-logo="https://i.ibb.co/4g5wKGWX/history-de.png" group-title="Lengyelország",HISTORY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755855.m3u8
+#EXTINF:-1 tvg-id="HOMETV.pl" tvg-name="HOME" tvg-logo="https://www.logolarimiz.com/europa/poland/home-tv-pl.png" group-title="Lengyelország",HOME
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755854.m3u8
+#EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="NAT GEO PEOPLE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/nat-geo-people-hd-pl.png" group-title="Lengyelország",NAT GEO PEOPLE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755853.m3u8
+#EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="NAT GEO PEOPLE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/nat-geo-people-hd-pl.png" group-title="Lengyelország",NAT GEO PEOPLE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755852.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.pl" tvg-name="NAT GEO WILD FHD" tvg-logo="https://i.ibb.co/j9FXh6CK/Nat-Geo-Wild.png" group-title="Lengyelország",NAT GEO WILD FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755851.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.pl" tvg-name="NAT GEO WILD HD" tvg-logo="https://i.ibb.co/j9FXh6CK/Nat-Geo-Wild.png" group-title="Lengyelország",NAT GEO WILD HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755850.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.pl" tvg-name="NATIONAL GEOGRAPHIC FHD" tvg-logo="https://i.ibb.co/8nSFc7LW/national-geographic-de.png" group-title="Lengyelország",NATIONAL GEOGRAPHIC FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755849.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.pl" tvg-name="NATIONAL GEOGRAPHIC HD" tvg-logo="https://i.ibb.co/8nSFc7LW/national-geographic-de.png" group-title="Lengyelország",NATIONAL GEOGRAPHIC HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755848.m3u8
+#EXTINF:-1 tvg-id="Planete+.pl" tvg-name="PLANETE+ FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/planete-plus-pl.png" group-title="Lengyelország",PLANETE+ FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755847.m3u8
+#EXTINF:-1 tvg-id="Planete+.pl" tvg-name="PLANETE+ HD" tvg-logo="https://www.logolarimiz.com/europa/poland/planete-plus-pl.png" group-title="Lengyelország",PLANETE+ HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755846.m3u8
+#EXTINF:-1 tvg-id="PolsatDoku.pl" tvg-name="POLSAT DOKU FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-doku-pl.png" group-title="Lengyelország",POLSAT DOKU FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755845.m3u8
+#EXTINF:-1 tvg-id="PolsatDoku.pl" tvg-name="POLSAT DOKU HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-doku-pl.png" group-title="Lengyelország",POLSAT DOKU HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755844.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatExplore.pl" tvg-name="POLSAT VIASAT EXPLORE FHD" tvg-logo="https://i.ibb.co/Z1wtTvB8/viasat-explore-hd-no.png" group-title="Lengyelország",POLSAT VIASAT EXPLORE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755843.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatExplore.pl" tvg-name="POLSAT VIASAT EXPLORE HD" tvg-logo="https://i.ibb.co/Z1wtTvB8/viasat-explore-hd-no.png" group-title="Lengyelország",POLSAT VIASAT EXPLORE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755842.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatHistory.pl" tvg-name="POLSAT VIASAT HISTORY FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-viasat-history-pl.png" group-title="Lengyelország",POLSAT VIASAT HISTORY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755841.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatHistory.pl" tvg-name="POLSAT VIASAT HISTORY HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-viasat-history-pl.png" group-title="Lengyelország",POLSAT VIASAT HISTORY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755840.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatNature.pl" tvg-name="POLSAT VIASAT NATURE FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-viasat-nature-pl.png" group-title="Lengyelország",POLSAT VIASAT NATURE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755839.m3u8
+#EXTINF:-1 tvg-id="PolsatViasatNature.pl" tvg-name="POLSAT VIASAT NATURE HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-viasat-nature-pl.png" group-title="Lengyelország",POLSAT VIASAT NATURE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755838.m3u8
+#EXTINF:-1 tvg-id="StudioMEDTV.pl" tvg-name="STUDIOMED TV FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/studiomed-tv-pl.png" group-title="Lengyelország",STUDIOMED TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755837.m3u8
+#EXTINF:-1 tvg-id="StudioMEDTV.pl" tvg-name="STUDIOMED TV HD" tvg-logo="https://www.logolarimiz.com/europa/poland/studiomed-tv-pl.png" group-title="Lengyelország",STUDIOMED TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755836.m3u8
+#EXTINF:-1 tvg-id="TLC.pl" tvg-name="TLC FHD" tvg-logo="https://i.ibb.co/5xxPq2kN/tlc-de.png" group-title="Lengyelország",TLC FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755835.m3u8
+#EXTINF:-1 tvg-id="TLC.pl" tvg-name="TLC HD" tvg-logo="https://i.ibb.co/5xxPq2kN/tlc-de.png" group-title="Lengyelország",TLC HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755834.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-name="TRAVEL CHANNEL FHD" tvg-logo="https://tvlogo.nl/files/ch/EXYU/TRAVELCHANNEL.png" group-title="Lengyelország",TRAVEL CHANNEL FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755833.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-name="TRAVEL CHANNEL HD" tvg-logo="https://tvlogo.nl/files/ch/EXYU/TRAVELCHANNEL.png" group-title="Lengyelország",TRAVEL CHANNEL HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755832.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVP KRYMINALY" tvg-logo="https://i.ibb.co/VWSjLFfK/423423images.png" group-title="Lengyelország",TVP KRYMINALY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/875637.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVP NAUKA" tvg-logo="https://i.ibb.co/LL0Mq8B/2026-10-06-19-11-27-Mozilla-Firefox.png" group-title="Lengyelország",TVP NAUKA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/875638.m3u8
+#EXTINF:-1 tvg-id="WaterPlanet.pl" tvg-name="WATER PLANET" tvg-logo="https://www.logolarimiz.com/europa/poland/planet-water-pl.png" group-title="Lengyelország",WATER PLANET
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755831.m3u8
+#EXTINF:-1 tvg-id="WaterPlanet.pl" tvg-name="WATER PLANET SD" tvg-logo="https://www.logolarimiz.com/europa/poland/planet-water-pl.png" group-title="Lengyelország",WATER PLANET SD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/755830.m3u8
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP INFO HD" tvg-logo="https://epg.ovh/logo/TVP+Info.png" group-title="Lengyelország",TVP INFO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667207.m3u8
+#EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="Polsat News HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news-pl.png" group-title="Lengyelország",Polsat News HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667203.m3u8
+#EXTINF:-1 tvg-id="PolsatNewsPolityka.pl" tvg-name="Polsat News Polityka HD" tvg-logo="https://i.ibb.co/0VJyvhQW/Polsat-News-Polityka-2024-gradient-svg.png" group-title="Lengyelország",Polsat News Polityka HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667199.m3u8
+#EXTINF:-1 tvg-id="PolsatNews2.pl" tvg-name="Polsat News 2" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-news2-pl.png" group-title="Lengyelország",Polsat News 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667204.m3u8
+#EXTINF:-1 tvg-id="TVN24.pl" tvg-name="TVN 24 HD" tvg-logo="https://epg.ovh/logo/TVN+24+HD.png" group-title="Lengyelország",TVN 24 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667205.m3u8
+#EXTINF:-1 tvg-id="TVN24BiS.pl" tvg-name="TVN24 BiS HD" tvg-logo="https://epg.ovh/logo/TVN+24+BiS.png" group-title="Lengyelország",TVN24 BiS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667206.m3u8
+#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV Republika" tvg-logo="https://epg.ovh/logo/Republika+TV.png" group-title="Lengyelország",TV Republika
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667201.m3u8
+#EXTINF:-1 tvg-id="wPolsce.pl.pl" tvg-name="wPolsce.pl" tvg-logo="https://epg.ovh/logo/WPolsce.pl.png" group-title="Lengyelország",wPolsce.pl
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667200.m3u8
+#EXTINF:-1 tvg-id="Biznes24.pl" tvg-name="Biznes24 HD" tvg-logo="https://epg.ovh/logo/Biznes24+HD.png" group-title="Lengyelország",Biznes24 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667202.m3u8
+#EXTINF:-1 tvg-id="BabyTV.pl" tvg-name="BABY TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/babytv.Playnow.png" group-title="Lengyelország",BABY TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839589.m3u8
+#EXTINF:-1 tvg-id="Boomerang.pl" tvg-name="BOOMERANG HD" tvg-logo="https://tvlogo.nl/files/ch/ALBANEXYU/BOOMERANG.png" group-title="Lengyelország",BOOMERANG HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839588.m3u8
+#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="DISNEY XD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/disneyxd.Playnow.png" group-title="Lengyelország",DISNEY XD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839587.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="DISNEY CHANNEL FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/disneychannel.Playnow.png" group-title="Lengyelország",DISNEY CHANNEL FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839586.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="DISNEY CHANNEL HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/disneychannel.Playnow.png" group-title="Lengyelország",DISNEY CHANNEL HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839585.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="DISNEY JUNIOR" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/disneyjr.Playnow.png" group-title="Lengyelország",DISNEY JUNIOR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839584.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.pl" tvg-name="CARTOON NETWORK FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/cartoonnetwork.Playnow.png" group-title="Lengyelország",CARTOON NETWORK FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839583.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.pl" tvg-name="CARTOON NETWORK HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/cartoonnetwork.Playnow.png" group-title="Lengyelország",CARTOON NETWORK HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839582.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.pl" tvg-name="CARTOONITO FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/cartoonito.Playnow.png" group-title="Lengyelország",CARTOONITO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839581.m3u8
+#EXTINF:-1 tvg-id="Cartoonito.pl" tvg-name="CARTOONITO HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/cartoonito.Playnow.png" group-title="Lengyelország",CARTOONITO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839580.m3u8
+#EXTINF:-1 tvg-id="BBCCBeebies.pl" tvg-name="CBEEBIES" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/cbeebiesbbc.Playnow.png" group-title="Lengyelország",CBEEBIES
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839579.m3u8
+#EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TEEN NICK FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/teennick.Playnow.png" group-title="Lengyelország",TEEN NICK FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839578.m3u8
+#EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TEEN NICK HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/teennick.Playnow.png" group-title="Lengyelország",TEEN NICK HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839577.m3u8
+#EXTINF:-1 tvg-id="NickJr.pl" tvg-name="NICK JR" tvg-logo="https://tvlogo.nl/files/ch/BULGAR/NICKJR.png" group-title="Lengyelország",NICK JR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839576.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.pl" tvg-name="NICKTOONS HD" tvg-logo="https://tvlogo.nl/files/ch/SCANDINAVIAN/NICKTOONS.png" group-title="Lengyelország",NICKTOONS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839575.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="NICKELODEON" tvg-logo="https://tvlogo.nl/files/ch/%C4%B0TALYA/NICKELODEON.png" group-title="Lengyelország",NICKELODEON
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839574.m3u8
+#EXTINF:-1 tvg-id="MiniMini+.pl" tvg-name="MINIMINI+ FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/minimini.Playnow.png" group-title="Lengyelország",MINIMINI+ FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839573.m3u8
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="JIM JAM" tvg-logo="https://tvlogo.nl/files/ch/BELC%C4%B0KA/JIMJAM.png" group-title="Lengyelország",JIM JAM
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839572.m3u8
+#EXTINF:-1 tvg-id="ducktv.pl" tvg-name="DUCK TV FHD" tvg-logo="https://r.resimlink.com/xrqao.png" group-title="Lengyelország",DUCK TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839571.m3u8
+#EXTINF:-1 tvg-id="ducktv.pl" tvg-name="DUCK TV HD" tvg-logo="https://r.resimlink.com/xrqao.png" group-title="Lengyelország",DUCK TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839570.m3u8
+#EXTINF:-1 tvg-id="teleTOON+.pl" tvg-name="TELETOON+  FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/teletoon.Playnow.png" group-title="Lengyelország",TELETOON+  FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839569.m3u8
+#EXTINF:-1 tvg-id="TVPABC.pl" tvg-name="TVP ABC" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/tvpabc.Playnow.png" group-title="Lengyelország",TVP ABC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839568.m3u8
+#EXTINF:-1 tvg-id="4FUNKIDS.pl" tvg-name="4FUN KIDS" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/4funkids.Playnow.png" group-title="Lengyelország",4FUN KIDS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839567.m3u8
+#EXTINF:-1 tvg-id="13Ulica.pl" tvg-name="13 Ulica HD" tvg-logo="https://epg.ovh/logo/13+Ulica.png" group-title="Lengyelország",13 Ulica HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667167.m3u8
+#EXTINF:-1 tvg-id="ActiveFamily.pl" tvg-name="Active Family" tvg-logo="https://epg.ovh/logo/Active+Family.png" group-title="Lengyelország",Active Family
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667153.m3u8
+#EXTINF:-1 tvg-id="Alekino+.pl" tvg-name="Ale Kino+ HD" tvg-logo="https://epg.ovh/logo/Ale+Kino+.png" group-title="Lengyelország",Ale Kino+ HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667190.m3u8
+#EXTINF:-1 tvg-id="AMC.pl" tvg-name="AMC HD" tvg-logo="https://i.ibb.co/JjbM9w4w/amc-hd-us.png" group-title="Lengyelország",AMC HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667168.m3u8
+#EXTINF:-1 tvg-id="AXNBlack.pl" tvg-name="AXN Black" tvg-logo="https://i.ibb.co/bRmhsjkd/axn-black-hd-de.png" group-title="Lengyelország",AXN Black
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667172.m3u8
+#EXTINF:-1 tvg-id="AXN.pl" tvg-name="AXN HD" tvg-logo="https://i.ibb.co/k60MBV2F/axn-hd-es.png" group-title="Lengyelország",AXN HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667171.m3u8
+#EXTINF:-1 tvg-id="AXNSpin.pl" tvg-name="AXN SPIN HD" tvg-logo="https://i.ibb.co/Rk625SzS/axn-spin-hd-pl.png" group-title="Lengyelország",AXN SPIN HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667170.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.pl" tvg-name="AXN White" tvg-logo="https://i.ibb.co/qLYwDVGR/axn-white-hd-es.png" group-title="Lengyelország",AXN White
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667169.m3u8
+#EXTINF:-1 tvg-id="CANAL+1.pl" tvg-name="CANAL+1 HD" tvg-logo="https://epg.ovh/logo/Canal+1.png" group-title="Lengyelország",CANAL+1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667195.m3u8
+#EXTINF:-1 tvg-id="CANAL+Film.pl" tvg-name="CANAL+ Film HD" tvg-logo="https://epg.ovh/logo/Canal++Film.png" group-title="Lengyelország",CANAL+ Film HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667193.m3u8
+#EXTINF:-1 tvg-id="CANAL+PREMIUM.pl" tvg-name="Canal+ Premium HD" tvg-logo="https://epg.ovh/logo/Canal+.png" group-title="Lengyelország",Canal+ Premium HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667196.m3u8
+#EXTINF:-1 tvg-id="CANAL+Seriale.pl" tvg-name="CANAL+ Seriale HD" tvg-logo="https://i.ibb.co/Zzdw9Pw5/canal-plus-seriale-pl.png" group-title="Lengyelország",CANAL+ Seriale HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667192.m3u8
+#EXTINF:-1 tvg-id="CBSEuropa.pl" tvg-name="CBS Europa HD" tvg-logo="https://epg.ovh/logo/CBS+Europa.png" group-title="Lengyelország",CBS Europa HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667150.m3u8
+#EXTINF:-1 tvg-id="Cinemax2.pl" tvg-name="Cinemax 2 HD" tvg-logo="https://epg.ovh/logo/Cinemax+2.png" group-title="Lengyelország",Cinemax 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667176.m3u8
+#EXTINF:-1 tvg-id="Cinemax.pl" tvg-name="Cinemax HD" tvg-logo="https://epg.ovh/logo/Cinemax.png" group-title="Lengyelország",Cinemax HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667177.m3u8
+#EXTINF:-1 tvg-id="CIPolsat.pl" tvg-name="CI Polsat HD" tvg-logo="https://epg.ovh/logo/Polsat+Crime.png" group-title="Lengyelország",CI Polsat HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667173.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.pl" tvg-name="Comedy Central HD" tvg-logo="https://i.ibb.co/FqXzbS9S/comedy-central-uk.png" group-title="Lengyelország",Comedy Central HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667175.m3u8
+#EXTINF:-1 tvg-id="EpicDrama.pl" tvg-name="Epic Drama HD" tvg-logo="https://epg.ovh/logo/Epic+Drama.png" group-title="Lengyelország",Epic Drama HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667147.m3u8
+#EXTINF:-1 tvg-id="FilmBoxAction.pl" tvg-name="FilmBox Action" tvg-logo="https://epg.ovh/logo/FilmBox+Action.png" group-title="Lengyelország",FilmBox Action
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667185.m3u8
+#EXTINF:-1 tvg-id="FilmBoxArthouse.pl" tvg-name="Filmbox Arthouse" tvg-logo="https://epg.ovh/logo/Filmbox+Arthouse.png" group-title="Lengyelország",Filmbox Arthouse
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667184.m3u8
+#EXTINF:-1 tvg-id="FilmBoxExtra.pl" tvg-name="FilmBox Extra HD" tvg-logo="https://epg.ovh/logo/Filmbox+Extra+HD.png" group-title="Lengyelország",FilmBox Extra HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667183.m3u8
+#EXTINF:-1 tvg-id="FilmBoxFamily.pl" tvg-name="FilmBox Family" tvg-logo="https://epg.ovh/logo/Filmbox+Family.png" group-title="Lengyelország",FilmBox Family
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667182.m3u8
+#EXTINF:-1 tvg-id="FilmBoxPremium.pl" tvg-name="Filmbox Premium HD" tvg-logo="https://epg.ovh/logo/Filmbox+Premium.png" group-title="Lengyelország",Filmbox Premium HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667181.m3u8
+#EXTINF:-1 tvg-id="FXComedy.pl" tvg-name="Fox Comedy HD" tvg-logo="https://epg.ovh/logo/FOX+Comedy+HD.png" group-title="Lengyelország",Fox Comedy HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667180.m3u8
+#EXTINF:-1 tvg-id="FX.pl" tvg-name="FOX HD" tvg-logo="https://epg.ovh/logo/Fox.pl.png" group-title="Lengyelország",FOX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667179.m3u8
+#EXTINF:-1 tvg-id="HBO2.pl" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/cKXQfYKj/hbo2-pl.png" group-title="Lengyelország",HBO 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667188.m3u8
+#EXTINF:-1 tvg-id="HBO3.pl" tvg-name="HBO 3 HD" tvg-logo="https://i.ibb.co/xtLkgcNn/hbo3-pl.png" group-title="Lengyelország",HBO 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667187.m3u8
+#EXTINF:-1 tvg-id="HBO.pl" tvg-name="HBO HD" tvg-logo="https://epg.ovh/logo/HBO.png" group-title="Lengyelország",HBO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667186.m3u8
+#EXTINF:-1 tvg-id="KinoPolska.pl" tvg-name="Kino Polska HD" tvg-logo="https://epg.ovh/logo/Kino+Polska.png" group-title="Lengyelország",Kino Polska HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667191.m3u8
+#EXTINF:-1 tvg-id="KinoTV.pl" tvg-name="Kino TV HD" tvg-logo="https://epg.ovh/logo/Kino+TV.png" group-title="Lengyelország",Kino TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667189.m3u8
+#EXTINF:-1 tvg-id="Novelas+.pl" tvg-name="Novelas+" tvg-logo="https://images.pluto.tv/channels/60b4c06717da110007ee1af6/colorLogoPNG.png" group-title="Lengyelország",Novelas+
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667164.m3u8
+#EXTINF:-1 tvg-id="Novelatv.pl" tvg-name="Novela Tv" tvg-logo="https://epg.ovh/logo/NOVELA+TV.png" group-title="Lengyelország",Novela Tv
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667149.m3u8
+#EXTINF:-1 tvg-id="NowaTV.pl" tvg-name="Nowa TV HD" tvg-logo="https://epg.ovh/logo/NOWA+TV.png" group-title="Lengyelország",Nowa TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667146.m3u8
+#EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-name="Paramount Network Polska" tvg-logo="https://epg.ovh/logo/Paramount+Channel.png" group-title="Lengyelország",Paramount Network Polska
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667152.m3u8
+#EXTINF:-1 tvg-id="PolsatComedyCentralExtra.pl" tvg-name="Polsat Comedy Central Extra HD" tvg-logo="https://i.ibb.co/0RzDbB91/polsat-comedy-central-extra-pl.png" group-title="Lengyelország",Polsat Comedy Central Extra HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667174.m3u8
+#EXTINF:-1 tvg-id="PolsatFilm.pl" tvg-name="Polsat Film HD" tvg-logo="https://epg.ovh/logo/Polsat+Film.png" group-title="Lengyelország",Polsat Film HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667155.m3u8
+#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale HD" tvg-logo="https://i.ibb.co/Vp9XsDm1/polsat-seriale-pl.png" group-title="Lengyelország",Polsat Seriale HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667154.m3u8
+#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="Romance TV" tvg-logo="https://epg.ovh/logo/ROMANCE+TV.png" group-title="Lengyelország",Romance TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667165.m3u8
+#EXTINF:-1 tvg-id="SCIFI.pl" tvg-name="SciFi HD" tvg-logo="https://epg.ovh/logo/Scifi+Universal.png" group-title="Lengyelország",SciFi HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667166.m3u8
+#EXTINF:-1 tvg-id="STOPKLATKA.pl" tvg-name="Stopklatka" tvg-logo="https://logo.koditvepg.com/PL/stopklatka.pl.png" group-title="Lengyelország",Stopklatka
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667145.m3u8
+#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="Super Polsat" tvg-logo="https://i.ibb.co/Mk3GDxfb/super-polsat-pl.png" group-title="Lengyelország",Super Polsat
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667162.m3u8
+#EXTINF:-1 tvg-id="TVPSeriale.pl" tvg-name="TVP Seriale" tvg-logo="https://epg.ovh/logo/TVP+Seriale.png" group-title="Lengyelország",TVP Seriale
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667197.m3u8
+#EXTINF:-1 tvg-id="TVT.pl" tvg-name="TVT Zgorzelec" tvg-logo="https://i.ibb.co/L20fdGC/TVT-Zgorzelec.png" group-title="Lengyelország",TVT Zgorzelec
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667143.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.pl" tvg-name="Warner TV HD" tvg-logo="https://i.ibb.co/fdb9ZH7M/warner-tv-fr.png" group-title="Lengyelország",Warner TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667178.m3u8
+#EXTINF:-1 tvg-id="MTVPolska.pl" tvg-name="MTV POLSKA" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/mtv.Playnow.png" group-title="Lengyelország",MTV POLSKA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839603.m3u8
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="DISCO POLO MUSIC" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/discopolomusic.Playnow.png" group-title="Lengyelország",DISCO POLO MUSIC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839602.m3u8
+#EXTINF:-1 tvg-id="PoloTV.pl" tvg-name="POLO TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polotv.Playnow.png" group-title="Lengyelország",POLO TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839601.m3u8
+#EXTINF:-1 tvg-id="STARStv.pl" tvg-name="STARS TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/starstv.Playnow.png" group-title="Lengyelország",STARS TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839600.m3u8
+#EXTINF:-1 tvg-id="4FUNtv.pl" tvg-name="4FUN TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/4funtv.Playnow.png" group-title="Lengyelország",4FUN TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839599.m3u8
+#EXTINF:-1 tvg-id="4FUNDANCE.pl" tvg-name="4FUN DANCE" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/4fundancetv.Playnow.png" group-title="Lengyelország",4FUN DANCE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839597.m3u8
+#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="ESKA ROCK TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eskarock.Playnow.png" group-title="Lengyelország",ESKA ROCK TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839596.m3u8
+#EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-name="ESKA TV EXTRA" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eskatvextra.Playnow.png" group-title="Lengyelország",ESKA TV EXTRA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839595.m3u8
+#EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="ESKA TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eskatv.Playnow.png" group-title="Lengyelország",ESKA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839594.m3u8
+#EXTINF:-1 tvg-id="VOXMusicTV.pl" tvg-name="VOX MUSIC TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/voxmusic.Playnow.png" group-title="Lengyelország",VOX MUSIC TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839593.m3u8
+#EXTINF:-1 tvg-id="Nutatv.pl" tvg-name="NUTA TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/nutatv.Playnow.png" group-title="Lengyelország",NUTA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839592.m3u8
+#EXTINF:-1 tvg-id="PolsatMusic.pl" tvg-name="POLSAT MUSIC" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatmusic.Playnow.png" group-title="Lengyelország",POLSAT MUSIC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839591.m3u8
+#EXTINF:-1 tvg-id="PowerTV.pl" tvg-name="POWER TV" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/powertv.Playnow.png" group-title="Lengyelország",POWER TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/839590.m3u8
+#EXTINF:-1 tvg-id="ElevenSports14K.pl" tvg-name="ELEVEN SPORTS 4K" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport1uhd.Playnow.png" group-title="Lengyelország",ELEVEN SPORTS 4K
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838319.m3u8
+#EXTINF:-1 tvg-id="ElevenSports1.pl" tvg-name="ELEVEN SPORT 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport1.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838318.m3u8
+#EXTINF:-1 tvg-id="ElevenSports1.pl" tvg-name="ELEVEN SPORT 1 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport1.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838317.m3u8
+#EXTINF:-1 tvg-id="ElevenSports2.pl" tvg-name="ELEVEN SPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport2.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838316.m3u8
+#EXTINF:-1 tvg-id="ElevenSports2.pl" tvg-name="ELEVEN SPORT 2 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport2.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838315.m3u8
+#EXTINF:-1 tvg-id="ElevenSports3.pl" tvg-name="ELEVEN SPORT 3 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport3.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838314.m3u8
+#EXTINF:-1 tvg-id="ElevenSports3.pl" tvg-name="ELEVEN SPORT 3 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport3.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838313.m3u8
+#EXTINF:-1 tvg-id="ElevenSports4.pl" tvg-name="ELEVEN SPORT 4 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport4.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838312.m3u8
+#EXTINF:-1 tvg-id="ElevenSports4.pl" tvg-name="ELEVEN SPORT 4 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/elevensport4.Playnow.png" group-title="Lengyelország",ELEVEN SPORT 4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838311.m3u8
+#EXTINF:-1 tvg-id="ElevenSports1.pl" tvg-name="POLSAT SPORT 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport1.Playnow.png" group-title="Lengyelország",POLSAT SPORT 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838310.m3u8
+#EXTINF:-1 tvg-id="PolsatSport1.pl" tvg-name="POLSAT SPORT 1 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport1.Playnow.png" group-title="Lengyelország",POLSAT SPORT 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838309.m3u8
+#EXTINF:-1 tvg-id="PolsatSport2.pl" tvg-name="POLSAT SPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport2.Playnow.png" group-title="Lengyelország",POLSAT SPORT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838308.m3u8
+#EXTINF:-1 tvg-id="PolsatSport2.pl" tvg-name="POLSAT SPORT 2 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport2.Playnow.png" group-title="Lengyelország",POLSAT SPORT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838307.m3u8
+#EXTINF:-1 tvg-id="PolsatSport3.pl" tvg-name="POLSAT SPORT 3 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport3.Playnow.png" group-title="Lengyelország",POLSAT SPORT 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838306.m3u8
+#EXTINF:-1 tvg-id="PolsatSport3.pl" tvg-name="POLSAT SPORT 3 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsport3.Playnow.png" group-title="Lengyelország",POLSAT SPORT 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838305.m3u8
+#EXTINF:-1 tvg-id="PolsatSportFight.pl" tvg-name="POLSAT SPORT FIGHT FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportfight.Playnow.png" group-title="Lengyelország",POLSAT SPORT FIGHT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838304.m3u8
+#EXTINF:-1 tvg-id="PolsatSportFight.pl" tvg-name="POLSAT SPORT FIGHT HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportfight.Playnow.png" group-title="Lengyelország",POLSAT SPORT FIGHT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838303.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium1.pl" tvg-name="POLSAT SPORT PREMIUM 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportpremium1super.Playnow.png" group-title="Lengyelország",POLSAT SPORT PREMIUM 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838302.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium1.pl" tvg-name="POLSAT SPORT PREMIUM 1 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportpremium1super.Playnow.png" group-title="Lengyelország",POLSAT SPORT PREMIUM 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838301.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium2.pl" tvg-name="POLSAT SPORT PREMIUM 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportpremium2super.Playnow.png" group-title="Lengyelország",POLSAT SPORT PREMIUM 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838300.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium2.pl" tvg-name="POLSAT SPORT PREMIUM 2 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/polsatsportpremium2super.Playnow.png" group-title="Lengyelország",POLSAT SPORT PREMIUM 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838299.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 1 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838298.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 1 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838297.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838296.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 2 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838295.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 3 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838294.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 3 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838293.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 4 FHD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838292.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLSAT SPORT EXTRA 4 HD" tvg-logo="https://www.logolarimiz.com/europa/poland/polsat-sport-extra-pl.png" group-title="Lengyelország",POLSAT SPORT EXTRA 4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838291.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport.pl" tvg-name="CANAL+ SPORT FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport.Playnow.png" group-title="Lengyelország",CANAL+ SPORT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838290.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport.pl" tvg-name="CANAL+ SPORT HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport.Playnow.png" group-title="Lengyelország",CANAL+ SPORT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838289.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport2.pl" tvg-name="CANAL+ SPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport2.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838288.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport2.pl" tvg-name="CANAL+ SPORT 2 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport2.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838287.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport3.pl" tvg-name="CANAL+ SPORT 3 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport3.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838286.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport3.pl" tvg-name="CANAL+ SPORT 3 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport3.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838285.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport4.pl" tvg-name="CANAL+ SPORT 4 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport4.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838284.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport4.pl" tvg-name="CANAL+ SPORT 4 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport4.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838283.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport5.pl" tvg-name="CANAL+ SPORT 5 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport5.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 5 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838282.m3u8
+#EXTINF:-1 tvg-id="CANAL+Sport5.pl" tvg-name="CANAL+ SPORT 5 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/canalplussport5.Playnow.png" group-title="Lengyelország",CANAL+ SPORT 5 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838281.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 1" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B1.png" group-title="Lengyelország",CANAL+ EXTRA 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838280.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 2" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B2.png" group-title="Lengyelország",CANAL+ EXTRA 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838279.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 3" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B3.png" group-title="Lengyelország",CANAL+ EXTRA 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838278.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 4" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B4.png" group-title="Lengyelország",CANAL+ EXTRA 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838277.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 5" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B5.png" group-title="Lengyelország",CANAL+ EXTRA 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838276.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 6" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B6.png" group-title="Lengyelország",CANAL+ EXTRA 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838275.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 7" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B7.png" group-title="Lengyelország",CANAL+ EXTRA 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838274.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 8" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B8.png" group-title="Lengyelország",CANAL+ EXTRA 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838273.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANAL+ EXTRA 9" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BExtra%2B9.png" group-title="Lengyelország",CANAL+ EXTRA 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838272.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE2.pl" tvg-name="CANAL+ LIVE EVENT 2" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BLive.png" group-title="Lengyelország",CANAL+ LIVE EVENT 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838271.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE3.pl" tvg-name="CANAL+ LIVE EVENT 3" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BLive.png" group-title="Lengyelország",CANAL+ LIVE EVENT 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838270.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE4.pl" tvg-name="CANAL+ LIVE EVENT 4" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Canal%2B%2BLive.png" group-title="Lengyelország",CANAL+ LIVE EVENT 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838269.m3u8
+#EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP SPORT FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/tvpsport.Playnow.png" group-title="Lengyelország",TVP SPORT FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838268.m3u8
+#EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP SPORT HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/tvpsport.Playnow.png" group-title="Lengyelország",TVP SPORT HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838267.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.pl" tvg-name="EUROSPORT 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eurosport1.Playnow.png" group-title="Lengyelország",EUROSPORT 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838266.m3u8
+#EXTINF:-1 tvg-id="Eurosport1.pl" tvg-name="EUROSPORT 1 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eurosport1.Playnow.png" group-title="Lengyelország",EUROSPORT 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838265.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.pl" tvg-name="EUROSPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eurosport2.Playnow.png" group-title="Lengyelország",EUROSPORT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838264.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.pl" tvg-name="EUROSPORT 2 HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/eurosport2.Playnow.png" group-title="Lengyelország",EUROSPORT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838263.m3u8
+#EXTINF:-1 tvg-id="Eurosport3.pl" tvg-name="EUROSPORT 3" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Eurosport%2B3.png" group-title="Lengyelország",EUROSPORT 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838262.m3u8
+#EXTINF:-1 tvg-id="Eurosport4.pl" tvg-name="EUROSPORT 4" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Eurosport%2B4.png" group-title="Lengyelország",EUROSPORT 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838261.m3u8
+#EXTINF:-1 tvg-id="ExtremeChannel.pl" tvg-name="EXTREME SPORTS FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/extreamechannel.Playnow.png" group-title="Lengyelország",EXTREME SPORTS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838260.m3u8
+#EXTINF:-1 tvg-id="ExtremeChannel.pl" tvg-name="EXTREME SPORTS HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/extreamechannel.Playnow.png" group-title="Lengyelország",EXTREME SPORTS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838259.m3u8
+#EXTINF:-1 tvg-id="Sportklub.pl" tvg-name="SPORTKLUB FHD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/SPORT_KLUB_HD.png" group-title="Lengyelország",SPORTKLUB FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838258.m3u8
+#EXTINF:-1 tvg-id="Sportklub.pl" tvg-name="SPORTKLUB HD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/SPORT_KLUB_HD.png" group-title="Lengyelország",SPORTKLUB HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838257.m3u8
+#EXTINF:-1 tvg-id="FightBox.pl" tvg-name="FIGHTBOX FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/fightbox.Playnow.png" group-title="Lengyelország",FIGHTBOX FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838256.m3u8
+#EXTINF:-1 tvg-id="FightBox.pl" tvg-name="FIGHTBOX HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/fightbox.Playnow.png" group-title="Lengyelország",FIGHTBOX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838255.m3u8
+#EXTINF:-1 tvg-id="Fightklub.pl" tvg-name="FIGHTKLUB FHD" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/FIGHTKLUB.png" group-title="Lengyelország",FIGHTKLUB FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838254.m3u8
+#EXTINF:-1 tvg-id="Fightklub.pl" tvg-name="FIGHTKLUB HD" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/FIGHTKLUB.png" group-title="Lengyelország",FIGHTKLUB HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838253.m3u8
+#EXTINF:-1 tvg-id="Motowizja.pl" tvg-name="MOTOWIZJA FHD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/motowizja.Playnow.jpeg" group-title="Lengyelország",MOTOWIZJA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838252.m3u8
+#EXTINF:-1 tvg-id="Motowizja.pl" tvg-name="MOTOWIZJA HD" tvg-logo="https://www.logolarimiz.com/logo/PolandPlayNowLogo/motowizja.Playnow.jpeg" group-title="Lengyelország",MOTOWIZJA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838251.m3u8
+#EXTINF:-1 tvg-id="GolfChannel.pl" tvg-name="GOLF ZONE FHD" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Golf%2BZone.png" group-title="Lengyelország",GOLF ZONE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838250.m3u8
+#EXTINF:-1 tvg-id="GolfChannel.pl" tvg-name="GOLF ZONE HD" tvg-logo="https://www.logolarimiz.com/Toplu/Poland/Golf%2BZone.png" group-title="Lengyelország",GOLF ZONE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/838249.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 1" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667316.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 2" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667317.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 3" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667318.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 4" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667319.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 5" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667320.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 6" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667321.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 7" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667322.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 8" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667323.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 9" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667324.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIAPLAY PL Event 10" tvg-logo="https://i.ibb.co/Vpxkm5VZ/viaplay-hz-nl.png" group-title="Lengyelország",VIAPLAY PL Event 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/667325.m3u8
+
+
+
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="«« ITALIA »»" tvg-logo="https://i.ibb.co/v4h08b8Z/blank.png" group-title="Olaszország",«« ITALIA »»
+https://i.ibb.co/tpZz548H/0690056.jpg
+#EXTINF:-1 tvg-id="" tvg-name="RAI 4K" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai4k.png" group-title="Olaszország",RAI 4K
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860596.m3u8
+#EXTINF:-1 tvg-id="RaiNews.it" tvg-name="RAI NEWS 24" tvg-logo="https://www.logolarimiz.com/logo/Italy/rainews24.png" group-title="Olaszország",RAI NEWS 24
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860595.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAI 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai1.png" group-title="Olaszország",RAI 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860594.m3u8
+#EXTINF:-1 tvg-id="Rai1.it" tvg-name="RAI 1 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai1.png" group-title="Olaszország",RAI 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860593.m3u8
+#EXTINF:-1 tvg-id="Rai2.it" tvg-name="RAI 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai2.png" group-title="Olaszország",RAI 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860592.m3u8
+#EXTINF:-1 tvg-id="Rai2.it" tvg-name="RAI 2 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai2.png" group-title="Olaszország",RAI 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860591.m3u8
+#EXTINF:-1 tvg-id="Rai3.it" tvg-name="RAI 3 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai3.png" group-title="Olaszország",RAI 3 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860590.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAI 3 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai3.png" group-title="Olaszország",RAI 3 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860589.m3u8
+#EXTINF:-1 tvg-id="Rai4.it" tvg-name="RAI 4 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai4.png" group-title="Olaszország",RAI 4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860588.m3u8
+#EXTINF:-1 tvg-id="Rai4.it" tvg-name="RAI 4 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai4.png" group-title="Olaszország",RAI 4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860587.m3u8
+#EXTINF:-1 tvg-id="Rai5.it" tvg-name="RAI 5 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai5.png" group-title="Olaszország",RAI 5 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860586.m3u8
+#EXTINF:-1 tvg-id="Rai5.it" tvg-name="RAI 5 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai5.png" group-title="Olaszország",RAI 5 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860585.m3u8
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="CANALE 5 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/canale5.png" group-title="Olaszország",CANALE 5 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860584.m3u8
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="CANALE 5 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/canale5.png" group-title="Olaszország",CANALE 5 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860583.m3u8
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="ITALIA 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/italia1.png" group-title="Olaszország",ITALIA 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860582.m3u8
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="ITALIA 1 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/italia1.png" group-title="Olaszország",ITALIA 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860581.m3u8
+#EXTINF:-1 tvg-id="Italia2.it" tvg-name="ITALIA 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/italia2.png" group-title="Olaszország",ITALIA 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860580.m3u8
+#EXTINF:-1 tvg-id="Italia2.it" tvg-name="ITALIA 2 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/italia2.png" group-title="Olaszország",ITALIA 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860579.m3u8
+#EXTINF:-1 tvg-id="La7.it" tvg-name="LA7 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la7.png" group-title="Olaszország",LA7 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860578.m3u8
+#EXTINF:-1 tvg-id="La7.it" tvg-name="LA7 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la7.png" group-title="Olaszország",LA7 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860577.m3u8
+#EXTINF:-1 tvg-id="TV8.it" tvg-name="TV8 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/tv8.png" group-title="Olaszország",TV8 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860576.m3u8
+#EXTINF:-1 tvg-id="TV8.it" tvg-name="TV8 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/tv8.png" group-title="Olaszország",TV8 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860575.m3u8
+#EXTINF:-1 tvg-id="RSILA1.it" tvg-name="RSI LA 1" tvg-logo="https://www.logolarimiz.com/logo/Italy/rsila1.png" group-title="Olaszország",RSI LA 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860574.m3u8
+#EXTINF:-1 tvg-id="RSILA2.it" tvg-name="RSI LA 2" tvg-logo="https://www.logolarimiz.com/logo/Italy/rsila2.png" group-title="Olaszország",RSI LA 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860573.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="RAI MOVIE FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raimovie.png" group-title="Olaszország",RAI MOVIE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860572.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="RAI MOVIE HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raimovie.png" group-title="Olaszország",RAI MOVIE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860571.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="RAI PREMIUM FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raipremium.png" group-title="Olaszország",RAI PREMIUM FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860570.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="RAI PREMIUM HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raipremium.png" group-title="Olaszország",RAI PREMIUM HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860569.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it" tvg-name="RAI SCUOLA FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raiscuola.png" group-title="Olaszország",RAI SCUOLA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860568.m3u8
+#EXTINF:-1 tvg-id="RaiScuola.it" tvg-name="RAI SCUOLA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raiscuola.png" group-title="Olaszország",RAI SCUOLA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860567.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="RAI STORIA FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raistoria.png" group-title="Olaszország",RAI STORIA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860566.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="RAI STORIA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/raistoria.png" group-title="Olaszország",RAI STORIA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860565.m3u8
+#EXTINF:-1 tvg-id="RealTime.it" tvg-name="REAL TIME FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/realtime.png" group-title="Olaszország",REAL TIME FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860564.m3u8
+#EXTINF:-1 tvg-id="RealTime.it" tvg-name="REAL TIME HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/realtime.png" group-title="Olaszország",REAL TIME HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860563.m3u8
+#EXTINF:-1 tvg-id="Rete4.it" tvg-name="RETE 4 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rete4.png" group-title="Olaszország",RETE 4 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860562.m3u8
+#EXTINF:-1 tvg-id="Rete4.it" tvg-name="RETE  4 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rete4.png" group-title="Olaszország",RETE  4 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860561.m3u8
+#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="20 MEDIASET FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/20mediaset.png" group-title="Olaszország",20 MEDIASET FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860560.m3u8
+#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="20 MEDIASET HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/20mediaset.png" group-title="Olaszország",20 MEDIASET HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860559.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANALE 7" tvg-logo="https://www.logolarimiz.com/logo/Italy/canale7.png" group-title="Olaszország",CANALE 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860558.m3u8
+#EXTINF:-1 tvg-id="cielo.it" tvg-name="CIELO FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cielo.png" group-title="Olaszország",CIELO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860557.m3u8
+#EXTINF:-1 tvg-id="cielo.it" tvg-name="CIELO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cielo.png" group-title="Olaszország",CIELO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860556.m3u8
+#EXTINF:-1 tvg-id="Cine34.it" tvg-name="CINE 34 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cine34.png" group-title="Olaszország",CINE 34 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860555.m3u8
+#EXTINF:-1 tvg-id="Cine34.it" tvg-name="CINE 34 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cine34.png" group-title="Olaszország",CINE 34 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860554.m3u8
+#EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX FHD" tvg-logo="https://www.logolarimiz.com/logo/germany/dmax.png" group-title="Olaszország",DMAX FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860553.m3u8
+#EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX HD" tvg-logo="https://www.logolarimiz.com/logo/germany/dmax.png" group-title="Olaszország",DMAX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860552.m3u8
+#EXTINF:-1 tvg-id="Focus.it" tvg-name="FOCUS" tvg-logo="https://www.logolarimiz.com/logo/Italy/focus.png" group-title="Olaszország",FOCUS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860551.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.it" tvg-name="FOOD NETWORK FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/foodnetwork.png" group-title="Olaszország",FOOD NETWORK FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860550.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.it" tvg-name="FOOD NETWORK HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/foodnetwork.png" group-title="Olaszország",FOOD NETWORK HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860549.m3u8
+#EXTINF:-1 tvg-id="GIALLO.it" tvg-name="GIALLO FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/giallo.png" group-title="Olaszország",GIALLO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860548.m3u8
+#EXTINF:-1 tvg-id="GIALLO.it" tvg-name="GIALLO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/giallo.png" group-title="Olaszország",GIALLO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860547.m3u8
+#EXTINF:-1 tvg-id="Iris.it" tvg-name="IRIS FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/iris.png" group-title="Olaszország",IRIS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860546.m3u8
+#EXTINF:-1 tvg-id="Iris.it" tvg-name="IRIS HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/iris.png" group-title="Olaszország",IRIS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860545.m3u8
+#EXTINF:-1 tvg-id="La5.it" tvg-name="LA 5 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la5.png" group-title="Olaszország",LA 5 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860544.m3u8
+#EXTINF:-1 tvg-id="La5.it" tvg-name="LA 5 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la5.png" group-title="Olaszország",LA 5 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860543.m3u8
+#EXTINF:-1 tvg-id="La7D.it" tvg-name="LA 7D FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la7d.png" group-title="Olaszország",LA 7D FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860542.m3u8
+#EXTINF:-1 tvg-id="La7D.it" tvg-name="LA 7D HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/la7d.png" group-title="Olaszország",LA 7D HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860541.m3u8
+#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-name="MEDIASET EXTRA FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/mediasetextra.png" group-title="Olaszország",MEDIASET EXTRA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860540.m3u8
+#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-name="MEDIASET EXTRA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/mediasetextra.png" group-title="Olaszország",MEDIASET EXTRA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860539.m3u8
+#EXTINF:-1 tvg-id="NOVE.it" tvg-name="NOVE FHD" tvg-logo="https://tvlogo.nl/files/ch/%C4%B0TALYA/nove_tv_it.png" group-title="Olaszország",NOVE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860538.m3u8
+#EXTINF:-1 tvg-id="NOVE.it" tvg-name="NOVE HD" tvg-logo="https://tvlogo.nl/files/ch/%C4%B0TALYA/nove_tv_it.png" group-title="Olaszország",NOVE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860537.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PADRE PIO TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/padrepiotv.png" group-title="Olaszország",PADRE PIO TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860536.m3u8
+#EXTINF:-1 tvg-id="SkyDocumentaries.it" tvg-name="SKY DOCUMENTARIES" tvg-logo="https://www.logolarimiz.com/europa/germany/skydocumentaries.png" group-title="Olaszország",SKY DOCUMENTARIES
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860535.m3u8
+#EXTINF:-1 tvg-id="SkyUno.it" tvg-name="SKY UNO" tvg-logo="https://www.logolarimiz.com/logo/Italy/skyuno.png" group-title="Olaszország",SKY UNO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860534.m3u8
+#EXTINF:-1 tvg-id="TOPcrime.it" tvg-name="TOP CRIME FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/topcrime.png" group-title="Olaszország",TOP CRIME FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860533.m3u8
+#EXTINF:-1 tvg-id="TOPcrime.it" tvg-name="TOP CRIME HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/topcrime.png" group-title="Olaszország",TOP CRIME HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860532.m3u8
+#EXTINF:-1 tvg-id="TV2000.it" tvg-name="TV2000 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/tv200.png" group-title="Olaszország",TV2000 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860531.m3u8
+#EXTINF:-1 tvg-id="TV2000.it" tvg-name="TV2000 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/tv200.png" group-title="Olaszország",TV2000 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860530.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIDEOLINA" tvg-logo="https://www.logolarimiz.com/logo/Italy/videolina.png" group-title="Olaszország",VIDEOLINA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860529.m3u8
+#EXTINF:-1 tvg-id="SkySport24.it" tvg-name="SKY SPORT 24 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-24.png" group-title="Olaszország",SKY SPORT 24 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860528.m3u8
+#EXTINF:-1 tvg-id="SkySport24.it" tvg-name="SKY SPORT 24 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-24.png" group-title="Olaszország",SKY SPORT 24 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860527.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="SKY SPORT UNO 4K" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-uno.png" group-title="Olaszország",SKY SPORT UNO 4K
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860526.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="SKY SPORT UNO FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-uno.png" group-title="Olaszország",SKY SPORT UNO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860525.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="SKY SPORT UNO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-uno.png" group-title="Olaszország",SKY SPORT UNO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860524.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it" tvg-name="SKY SPORT MAX FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-max.png" group-title="Olaszország",SKY SPORT MAX FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860523.m3u8
+#EXTINF:-1 tvg-id="SkySportMax.it" tvg-name="SKY SPORT MAX HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-max.png" group-title="Olaszország",SKY SPORT MAX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860522.m3u8
+#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="SKY SPORT ARENA FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-arena.png" group-title="Olaszország",SKY SPORT ARENA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860521.m3u8
+#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="SKY SPORT ARENA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-arena.png" group-title="Olaszország",SKY SPORT ARENA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860520.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="SKY SPORT TENNIS FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-tennis.png" group-title="Olaszország",SKY SPORT TENNIS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860519.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="SKY SPORT TENNIS HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-tennis.png" group-title="Olaszország",SKY SPORT TENNIS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860518.m3u8
+#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="SKY SPORT F1 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-f1.png" group-title="Olaszország",SKY SPORT F1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860517.m3u8
+#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="SKY SPORT F1 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-f1.png" group-title="Olaszország",SKY SPORT F1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860516.m3u8
+#EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="SKY SPORT MOTOGP FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-motogp.png" group-title="Olaszország",SKY SPORT MOTOGP FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860515.m3u8
+#EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="SKY SPORT MOTOGP HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-motogp.png" group-title="Olaszország",SKY SPORT MOTOGP HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860514.m3u8
+#EXTINF:-1 tvg-id="SkySportGolf.it" tvg-name="SKY SPORT GOLF FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-golf.png" group-title="Olaszország",SKY SPORT GOLF FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860513.m3u8
+#EXTINF:-1 tvg-id="SkySportGolf.it" tvg-name="SKY SPORT GOLF HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-golf.png" group-title="Olaszország",SKY SPORT GOLF HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860512.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT BASKET FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-basket.png" group-title="Olaszország",SKY SPORT BASKET FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860511.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT BASKET HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-basket.png" group-title="Olaszország",SKY SPORT BASKET HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860510.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT MIX HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-legend.png" group-title="Olaszország",SKY SPORT MIX HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860509.m3u8
+#EXTINF:-1 tvg-id="SkySportLegend.it" tvg-name="SKY SPORT LEGEND HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-sport-legend.png" group-title="Olaszország",SKY SPORT LEGEND HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860508.m3u8
+#EXTINF:-1 tvg-id="ACISportTv.it" tvg-name="SKY ACI SPORT TV FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-aci-sport.png" group-title="Olaszország",SKY ACI SPORT TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860507.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOP CALCIO 24 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/top-calcio-24.png" group-title="Olaszország",TOP CALCIO 24 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860506.m3u8
+#EXTINF:-1 tvg-id="SuperTennis.it" tvg-name="SUPERTENNIS FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/supertennis.png" group-title="Olaszország",SUPERTENNIS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860505.m3u8
+#EXTINF:-1 tvg-id="SuperTennis.it" tvg-name="SUPERTENNIS HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/supertennis.png" group-title="Olaszország",SUPERTENNIS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860504.m3u8
+#EXTINF:-1 tvg-id="Eurosport.it" tvg-name="EUROSPORT 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/eurosport-1.png" group-title="Olaszország",EUROSPORT 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860503.m3u8
+#EXTINF:-1 tvg-id="Eurosport.it" tvg-name="EUROSPORT 1 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/eurosport-1.png" group-title="Olaszország",EUROSPORT 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860502.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.it" tvg-name="EUROSPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/eurosport-2.png" group-title="Olaszország",EUROSPORT 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860501.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.it" tvg-name="EUROSPORT 2 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/eurosport-2.png" group-title="Olaszország",EUROSPORT 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860500.m3u8
+#EXTINF:-1 tvg-id="BIKE.it" tvg-name="BIKE CHANNEL FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/bike-channel.png" group-title="Olaszország",BIKE CHANNEL FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860499.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it" tvg-name="HORSE TV HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/horse-tv.png" group-title="Olaszország",HORSE TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860498.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAI SPORT+ 4K" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-sport-plus.png" group-title="Olaszország",RAI SPORT+ 4K
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860497.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAI SPORT PLUS HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-sport-plus.png" group-title="Olaszország",RAI SPORT PLUS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860496.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SPORTITALIA PRIMAVERA" tvg-logo="https://www.logolarimiz.com/logo/Italy/sportitalia.png" group-title="Olaszország",SPORTITALIA PRIMAVERA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860495.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="SPORTITALIA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sportitalia.png" group-title="Olaszország",SPORTITALIA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860494.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="SPORTITALIA" tvg-logo="https://www.logolarimiz.com/logo/Italy/sportitalia.png" group-title="Olaszország",SPORTITALIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860493.m3u8
+#EXTINF:-1 tvg-id="JUVENTUS.SerieA" tvg-name="JUVENTUS TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/juventus-tv.png" group-title="Olaszország",JUVENTUS TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860492.m3u8
+#EXTINF:-1 tvg-id="InterTV.it" tvg-name="INTER TV FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/inter-tv.png" group-title="Olaszország",INTER TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860491.m3u8
+#EXTINF:-1 tvg-id="InterTV.it" tvg-name="INTER TV HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/inter-tv.png" group-title="Olaszország",INTER TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860490.m3u8
+#EXTINF:-1 tvg-id="MilanTV.it" tvg-name="MILAN TV FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/milan-tv.png" group-title="Olaszország",MILAN TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860489.m3u8
+#EXTINF:-1 tvg-id="MilanTV.it" tvg-name="MILAN TV HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/milan-tv.png" group-title="Olaszország",MILAN TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860488.m3u8
+#EXTINF:-1 tvg-id="LazioStyleCh.it" tvg-name="LAZIOSTYLE CHANNEL" tvg-logo="https://www.logolarimiz.com/logo/Italy/laziostyle-channel.png" group-title="Olaszország",LAZIOSTYLE CHANNEL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860487.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SPORTITALIA SOLO CALCIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/sportitalia.png" group-title="Olaszország",SPORTITALIA SOLO CALCIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860486.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SI CALCIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SI CALCIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860485.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CALCIO SERIE A FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO SERIE A FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860484.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CALCIO SERIE A HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO SERIE A HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860483.m3u8
+#EXTINF:-1 tvg-id="SkySport251.it" tvg-name="SKY CALCIO 251 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 251 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860482.m3u8
+#EXTINF:-1 tvg-id="SkySport251.it" tvg-name="SKY CALCIO 251 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 251 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860481.m3u8
+#EXTINF:-1 tvg-id="SkySport252.it" tvg-name="SKY CALCIO 252 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 252 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860480.m3u8
+#EXTINF:-1 tvg-id="SkySport252.it" tvg-name="SKY CALCIO 252 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 252 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860479.m3u8
+#EXTINF:-1 tvg-id="SkySport253.it" tvg-name="SKY CALCIO 253 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 253 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860478.m3u8
+#EXTINF:-1 tvg-id="SkySport253.it" tvg-name="SKY CALCIO 253 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 253 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860477.m3u8
+#EXTINF:-1 tvg-id="SkySport254.it" tvg-name="SKY CALCIO 254 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 254 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860476.m3u8
+#EXTINF:-1 tvg-id="SkySport254.it" tvg-name="SKY CALCIO 254 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 254 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860475.m3u8
+#EXTINF:-1 tvg-id="SkySport255.it" tvg-name="SKY CALCIO 255 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 255 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860474.m3u8
+#EXTINF:-1 tvg-id="SkySport255.it" tvg-name="SKY CALCIO 255 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 255 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860473.m3u8
+#EXTINF:-1 tvg-id="SkySport256.it" tvg-name="SKY CALCIO 256 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 256 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860472.m3u8
+#EXTINF:-1 tvg-id="SkySport256.it" tvg-name="SKY CALCIO 256 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 256 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860471.m3u8
+#EXTINF:-1 tvg-id="SkySport257.it" tvg-name="SKY CALCIO 257 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 257 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860470.m3u8
+#EXTINF:-1 tvg-id="SkySport257.it" tvg-name="SKY CALCIO 257 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 257 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860469.m3u8
+#EXTINF:-1 tvg-id="SkySport258.it" tvg-name="SKY CALCIO 258 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 258 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860468.m3u8
+#EXTINF:-1 tvg-id="SkySport259.it" tvg-name="SKY CALCIO 259 FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 259 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860467.m3u8
+#EXTINF:-1 tvg-id="SkySport259.it" tvg-name="SKY CALCIO 259 HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-calcio.png" group-title="Olaszország",SKY CALCIO 259 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860466.m3u8
+#EXTINF:-1 tvg-id="DAZN1.it" tvg-name="DAZN 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 1 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860465.m3u8
+#EXTINF:-1 tvg-id="DAZN1.it" tvg-name="DAZN 1 HD" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 1 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860464.m3u8
+#EXTINF:-1 tvg-id="DAZN2.it" tvg-name="DAZN 2 FHD" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 2 FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860463.m3u8
+#EXTINF:-1 tvg-id="DAZN2.it" tvg-name="DAZN 2 HD" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 2 HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860462.m3u8
+#EXTINF:-1 tvg-id="DAZN3.it" tvg-name="DAZN 3" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860461.m3u8
+#EXTINF:-1 tvg-id="DAZN4.it" tvg-name="DAZN 4" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860460.m3u8
+#EXTINF:-1 tvg-id="DAZN5.it" tvg-name="DAZN 5" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860459.m3u8
+#EXTINF:-1 tvg-id="DAZN6.it" tvg-name="DAZN 6" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860458.m3u8
+#EXTINF:-1 tvg-id="DAZN7.it" tvg-name="DAZN 7" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860457.m3u8
+#EXTINF:-1 tvg-id="DAZN8.it" tvg-name="DAZN 8" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860456.m3u8
+#EXTINF:-1 tvg-id="DAZN9.it" tvg-name="DAZN 9" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860455.m3u8
+#EXTINF:-1 tvg-id="DAZN10.it" tvg-name="DAZN 10" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860454.m3u8
+#EXTINF:-1 tvg-id="DAZN11.it" tvg-name="DAZN 11" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 11
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860453.m3u8
+#EXTINF:-1 tvg-id="DAZN12.it" tvg-name="DAZN 12" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 12
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860452.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860451.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 1" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860450.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 2" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860449.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 3" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860448.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 4" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860447.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 5" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860446.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 6" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860445.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 7" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860444.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 8" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860443.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 9" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860442.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 10" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860441.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 11" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 11
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860440.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 12" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 12
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860439.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 13" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 13
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860438.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 14" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 14
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860437.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 14" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 14
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860436.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 15" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 15
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860435.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 16" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 16
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860434.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 17" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 17
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860433.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 18" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 18
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860432.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 19" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 19
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860431.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 19" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 19
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860430.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 20" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN EVENT 20
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860429.m3u8
+#EXTINF:-1 tvg-id="JUVENTUS.SerieA" tvg-name="DAZN SERIE A JUVENTUS 1" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A JUVENTUS 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860428.m3u8
+#EXTINF:-1 tvg-id="INTER.SerieA" tvg-name="DAZN SERIE A INTER 2" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A INTER 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860427.m3u8
+#EXTINF:-1 tvg-id="MILAN.SerieA" tvg-name="DAZN SERIE A MILAN 3" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A MILAN 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860426.m3u8
+#EXTINF:-1 tvg-id="NAPOLI.SerieA" tvg-name="DAZN SERIE A NAPOLI 4" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A NAPOLI 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860425.m3u8
+#EXTINF:-1 tvg-id="ROMA.SerieA" tvg-name="DAZN SERIE A ROMA 5" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A ROMA 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860424.m3u8
+#EXTINF:-1 tvg-id="LAZIO.SerieA" tvg-name="DAZN SERIE A LAZIO 6" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A LAZIO 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860423.m3u8
+#EXTINF:-1 tvg-id="COMO.SerieA" tvg-name="DAZN SERIE A COMO 7" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A COMO 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860422.m3u8
+#EXTINF:-1 tvg-id="ATALANTA.SerieA" tvg-name="DAZN SERIE A ATALANTA 8" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A ATALANTA 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860421.m3u8
+#EXTINF:-1 tvg-id="BOLOGNA.SerieA" tvg-name="DAZN SERIE A BOLOGNA 9" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A BOLOGNA 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860420.m3u8
+#EXTINF:-1 tvg-id="GENOA.SerieA" tvg-name="DAZN SERIE A GENOA 10" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A GENOA 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860419.m3u8
+#EXTINF:-1 tvg-id="FIORENTINA.SerieA" tvg-name="DAZN SERIE A FIORENTINA 11" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A FIORENTINA 11
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860418.m3u8
+#EXTINF:-1 tvg-id="SASSUOLO.SerieA" tvg-name="DAZN SERIE A SASSUOLO 12" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A SASSUOLO 12
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860417.m3u8
+#EXTINF:-1 tvg-id="PISA.SerieA" tvg-name="DAZN SERIE A PISA 13" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A PISA 13
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860416.m3u8
+#EXTINF:-1 tvg-id="UDINESE.SerieA" tvg-name="DAZN SERIE A UDINESE 14" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A UDINESE 14
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860415.m3u8
+#EXTINF:-1 tvg-id="HELLASVERONA.SerieA" tvg-name="DAZN SERIE A HELLAS VERONA 15" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A HELLAS VERONA 15
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860414.m3u8
+#EXTINF:-1 tvg-id="TORINO.SerieA" tvg-name="DAZN SERIE A TORINO 16" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A TORINO 16
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860413.m3u8
+#EXTINF:-1 tvg-id="CREMONESE.SerieA" tvg-name="DAZN SERIE A CREMONESE 17" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A CREMONESE 17
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860412.m3u8
+#EXTINF:-1 tvg-id="LECCE.SerieA" tvg-name="DAZN SERIE A LECCE 18" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A LECCE 18
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860411.m3u8
+#EXTINF:-1 tvg-id="CAGLIARI.SerieA" tvg-name="DAZN SERIE A CAGLIARI 19" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A CAGLIARI 19
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860410.m3u8
+#EXTINF:-1 tvg-id="PARMA.SerieA" tvg-name="DAZN SERIE A PARMA 20" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN SERIE A PARMA 20
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860409.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 1 SERIE B BARI" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 1 SERIE B BARI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860408.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 2 SERIE B AVELLINO" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 2 SERIE B AVELLINO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860407.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 3 SERIE B CARRARESE" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 3 SERIE B CARRARESE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860406.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 4 SERIE B CATANZARO" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 4 SERIE B CATANZARO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860405.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 5 SERIE B CESENA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 5 SERIE B CESENA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860404.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 6 SERIE B PESCARA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 6 SERIE B PESCARA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860403.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 7 SERIE B VIRTUS ENTELLA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 7 SERIE B VIRTUS ENTELLA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860402.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 8 SERIE B MONZA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 8 SERIE B MONZA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860401.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 9 SERIE B FROSINONE" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 9 SERIE B FROSINONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860400.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 10 SERIE B JUVE STABIA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 10 SERIE B JUVE STABIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860399.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 11 SERIE B MANTOVA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 11 SERIE B MANTOVA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860398.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 12 SERIE B MODENA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 12 SERIE B MODENA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860397.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 13 SERIE B PALERMO" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 13 SERIE B PALERMO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860396.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 14 SERIE B EMPOLI" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 14 SERIE B EMPOLI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860395.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 15 SERIE B REGGIANA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 15 SERIE B REGGIANA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860394.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 16 SERIE B PADOVA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 16 SERIE B PADOVA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860393.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 17 SERIE B SAMPDORIA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 17 SERIE B SAMPDORIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860392.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 18 SERIE B VENEZIA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 18 SERIE B VENEZIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860391.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 19 SERIE B SPEZIA" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 19 SERIE B SPEZIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860390.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 20 SERIE B SUDTIROL" tvg-logo="https://www.logolarimiz.com/logo/germany/daznevent.gif" group-title="Olaszország",DAZN 20 SERIE B SUDTIROL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860389.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="SKY CINEMA UNO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-uno.png" group-title="Olaszország",SKY CINEMA UNO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860388.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA UNO +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-uno.png" group-title="Olaszország",SKY CINEMA UNO +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860387.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA DUE +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-due.png" group-title="Olaszország",SKY CINEMA DUE +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860386.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaAction.it" tvg-name="SKY CINEMA ACTION FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-action.png" group-title="Olaszország",SKY CINEMA ACTION FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860385.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaAction.it" tvg-name="SKY CINEMA ACTION HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-action.png" group-title="Olaszország",SKY CINEMA ACTION HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860384.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-action.png" group-title="Olaszország",SKY CINEMA ACTION +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860383.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it" tvg-name="SKY CINEMA COLLECTION FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-collection.png" group-title="Olaszország",SKY CINEMA COLLECTION FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860382.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaCollection.it" tvg-name="SKY CINEMA COLLECTION HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-collection.png" group-title="Olaszország",SKY CINEMA COLLECTION HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860381.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA COLLECTION +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-collection.png" group-title="Olaszország",SKY CINEMA COLLECTION +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860380.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="SKY CINEMA COMEDY FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-comedy.png" group-title="Olaszország",SKY CINEMA COMEDY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860379.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="SKY CINEMA COMEDY HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-comedy.png" group-title="Olaszország",SKY CINEMA COMEDY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860378.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="SKY CINEMA DRAMA FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-drama.png" group-title="Olaszország",SKY CINEMA DRAMA FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860377.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="SKY CINEMA DRAMA HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-drama.png" group-title="Olaszország",SKY CINEMA DRAMA HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860376.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it" tvg-name="SKY CINEMA FAMILY FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-family.png" group-title="Olaszország",SKY CINEMA FAMILY FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860375.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaFamily.it" tvg-name="SKY CINEMA FAMILY HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-family.png" group-title="Olaszország",SKY CINEMA FAMILY HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860374.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FAMILY +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-family.png" group-title="Olaszország",SKY CINEMA FAMILY +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860373.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaRomance.it" tvg-name="SKY CINEMA ROMANCE FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-romance.png" group-title="Olaszország",SKY CINEMA ROMANCE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860372.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaRomance.it" tvg-name="SKY CINEMA ROMANCE HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-romance.png" group-title="Olaszország",SKY CINEMA ROMANCE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860371.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it" tvg-name="SKY CINEMA SUSPENSE FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-suspense.png" group-title="Olaszország",SKY CINEMA SUSPENSE FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860370.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaSuspense.it" tvg-name="SKY CINEMA SUSPENSE HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-cinema-suspense.png" group-title="Olaszország",SKY CINEMA SUSPENSE HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860369.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOTO" tvg-logo="https://www.logolarimiz.com/logo/Italy/toto.png" group-title="Olaszország",TOTO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860368.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RAMBO" tvg-logo="https://www.logolarimiz.com/logo/Italy/rambo.png" group-title="Olaszország",RAMBO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860367.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ROCKY" tvg-logo="https://www.logolarimiz.com/logo/Italy/rocky.png" group-title="Olaszország",ROCKY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860366.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA OSCAR" tvg-logo="https://www.logolarimiz.com/logo/Italy/cinema-oscar.png" group-title="Olaszország",CINEMA OSCAR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860365.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEPANETTONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/cinepanettone.png" group-title="Olaszország",CINEPANETTONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860364.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="007" tvg-logo="https://www.logolarimiz.com/logo/Italy/007.png" group-title="Olaszország",007
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860363.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MISSION IMPOSSIBLE" tvg-logo="https://www.logolarimiz.com/logo/Italy/mission-impossible.png" group-title="Olaszország",MISSION IMPOSSIBLE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860362.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FAST & FURIOUS" tvg-logo="https://www.logolarimiz.com/logo/Italy/fast-furious.png" group-title="Olaszország",FAST & FURIOUS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860361.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PREDATOR" tvg-logo="https://www.logolarimiz.com/logo/Italy/predator.png" group-title="Olaszország",PREDATOR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860360.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BOURNE" tvg-logo="https://www.logolarimiz.com/logo/Italy/bourne.png" group-title="Olaszország",BOURNE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860359.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ARMA LETALE" tvg-logo="https://www.logolarimiz.com/logo/Italy/arma-letale.png" group-title="Olaszország",ARMA LETALE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860358.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MARVEL" tvg-logo="https://www.logolarimiz.com/logo/Italy/marvel.png" group-title="Olaszország",MARVEL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860357.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MANGAS" tvg-logo="https://www.logolarimiz.com/logo/Italy/mangas.png" group-title="Olaszország",MANGAS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860356.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA WESTERN" tvg-logo="https://www.logolarimiz.com/logo/Italy/cinema-western.png" group-title="Olaszország",CINEMA WESTERN
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860355.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA ANIMAZIONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/cinema-animazione.png" group-title="Olaszország",CINEMA ANIMAZIONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860354.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PULSE CINEMA" tvg-logo="https://www.logolarimiz.com/logo/Italy/pulse-cinema.png" group-title="Olaszország",PULSE CINEMA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860353.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA ARTI MARZIALI E LOTTA" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-arti-marziali-e-lotta.png" group-title="Olaszország",CINEMA ARTI MARZIALI E LOTTA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860352.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA AVVENTURA" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-avventura.png" group-title="Olaszország",CINEMA AVVENTURA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860351.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA AZIONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-azione.png" group-title="Olaszország",CINEMA AZIONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860350.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA BIOGRAFICO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-biografico.png" group-title="Olaszország",CINEMA BIOGRAFICO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860349.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA COMICO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-comico.png" group-title="Olaszország",CINEMA COMICO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860348.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA COMMEDIA" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-commedia.png" group-title="Olaszország",CINEMA COMMEDIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860347.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA CRIMINE" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-crimine.png" group-title="Olaszország",CINEMA CRIMINE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860346.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA DOCUMENTARIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-documentario.png" group-title="Olaszország",CINEMA DOCUMENTARIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860345.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA DRAMMATICO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-drammatico.png" group-title="Olaszország",CINEMA DRAMMATICO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860344.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA FAMILY" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-family.png" group-title="Olaszország",CINEMA FAMILY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860343.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA FANTASCIENZA" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-fantascienza.png" group-title="Olaszország",CINEMA FANTASCIENZA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860342.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA FANTASY" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-fantasy.png" group-title="Olaszország",CINEMA FANTASY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860341.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA GANGSTER" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-gangster.png" group-title="Olaszország",CINEMA GANGSTER
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860340.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA GUERRA" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-guerra.png" group-title="Olaszország",CINEMA GUERRA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860339.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA HORROR" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-horror.png" group-title="Olaszország",CINEMA HORROR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860338.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA MISTERO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-mistero.png" group-title="Olaszország",CINEMA MISTERO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860337.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA MUSICAL" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-musical.png" group-title="Olaszország",CINEMA MUSICAL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860336.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA NOIR" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-noir.png" group-title="Olaszország",CINEMA NOIR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860335.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA POLIZIESCO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-poliziesco.png" group-title="Olaszország",CINEMA POLIZIESCO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860334.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA ROMANTICO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-romantico.png" group-title="Olaszország",CINEMA ROMANTICO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860333.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA SPORTIVO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-sportivo.png" group-title="Olaszország",CINEMA SPORTIVO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860332.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA STORICO" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-storico.png" group-title="Olaszország",CINEMA STORICO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860331.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINEMA THRILLER" tvg-logo="https://www.logolarimiz.com/logo/Italy/xlime-thriller.png" group-title="Olaszország",CINEMA THRILLER
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860330.m3u8
+#EXTINF:-1 tvg-id="Primafila1.it" tvg-name="SKY PRIMAFILA 1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860329.m3u8
+#EXTINF:-1 tvg-id="Primafila2.it" tvg-name="SKY PRIMAFILA 2" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860328.m3u8
+#EXTINF:-1 tvg-id="Primafila3.it" tvg-name="SKY PRIMAFILA 3" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860327.m3u8
+#EXTINF:-1 tvg-id="Primafila4.it" tvg-name="SKY PRIMAFILA 4" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860326.m3u8
+#EXTINF:-1 tvg-id="Primafila5.it" tvg-name="SKY PRIMAFILA 5" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860325.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 6" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860324.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 7" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860323.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 8" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860322.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 9" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860321.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 10" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860320.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 11" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 11
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860319.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 12" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 12
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860318.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 13" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 13
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860317.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 14" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 14
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860316.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 15" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 15
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860315.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 16" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 16
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860314.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 17" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 17
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860313.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA 18" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila.png" group-title="Olaszország",SKY PRIMAFILA 18
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860312.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 1" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860311.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 2" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860310.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 3" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 3
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860309.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 4" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 4
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860308.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 5" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 5
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860307.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 6" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 6
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860306.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 7" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 7
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860305.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 8" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 8
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860304.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 9" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 9
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860303.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 10" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 10
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860302.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 11" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 11
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860301.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 12" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 12
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860300.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 13" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 13
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860299.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 14" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 14
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860298.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 15" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 15
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860297.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 16" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 16
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860296.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 17" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 17
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860295.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SKY PRIMAFILA PREMIERE 18" tvg-logo="https://www.logolarimiz.com/logo/Italy/sky-primafila-premiere.png" group-title="Olaszország",SKY PRIMAFILA PREMIERE 18
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860294.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BUD SPENCER E TERENCE HILL" tvg-logo="https://www.logolarimiz.com/logo/Italy/bud-spencer-terence-hill.png" group-title="Olaszország",BUD SPENCER E TERENCE HILL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860293.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALDO GIOVANNI E GIACOMO" tvg-logo="https://www.logolarimiz.com/logo/Italy/aldo-giovanni-giacomo.png" group-title="Olaszország",ALDO GIOVANNI E GIACOMO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860292.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DE SICA E BOLDI" tvg-logo="https://www.logolarimiz.com/logo/Italy/de-sica-boldi.png" group-title="Olaszország",DE SICA E BOLDI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860291.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FRANCO E CICCIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/franco-ciccio.png" group-title="Olaszország",FRANCO E CICCIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860290.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FICARRA E PICONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/ficarra-picone.png" group-title="Olaszország",FICARRA E PICONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860289.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PROIETTI E MONTESANO" tvg-logo="https://www.logolarimiz.com/logo/Italy/proietti-montesano.png" group-title="Olaszország",PROIETTI E MONTESANO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860288.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CHECCO ZALONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/checco-zalone.png" group-title="Olaszország",CHECCO ZALONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860287.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALESSANDRO SIANI" tvg-logo="https://www.logolarimiz.com/logo/Italy/alessandro-siani.png" group-title="Olaszország",ALESSANDRO SIANI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860286.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALVARO VITALE" tvg-logo="https://www.logolarimiz.com/logo/Italy/alvaro-vitale.png" group-title="Olaszország",ALVARO VITALE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860285.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BIAGIO IZZO" tvg-logo="https://www.logolarimiz.com/logo/Italy/biagio-izzo.png" group-title="Olaszország",BIAGIO IZZO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860284.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LINO BANFI" tvg-logo="https://www.logolarimiz.com/logo/Italy/lino-banfi.png" group-title="Olaszország",LINO BANFI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860283.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CARLO VERDONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/carlo-verdone.png" group-title="Olaszország",CARLO VERDONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860282.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DIEGO ABATANTUONO" tvg-logo="https://www.logolarimiz.com/logo/Italy/diego-abatantuono.png" group-title="Olaszország",DIEGO ABATANTUONO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860281.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LEONARDO PIERACCIONI" tvg-logo="https://www.logolarimiz.com/logo/Italy/leonardo-pieraccioni.png" group-title="Olaszország",LEONARDO PIERACCIONI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860280.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ALBERTO SORDI" tvg-logo="https://www.logolarimiz.com/logo/Italy/alberto-sordi.png" group-title="Olaszország",ALBERTO SORDI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860279.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ADRIANO CELENTANO" tvg-logo="https://www.logolarimiz.com/logo/Italy/adriano-celentano.png" group-title="Olaszország",ADRIANO CELENTANO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860278.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MARIO MEROLA" tvg-logo="https://www.logolarimiz.com/logo/Italy/mario-merola.png" group-title="Olaszország",MARIO MEROLA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860277.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NINO D'ANGELO" tvg-logo="https://www.logolarimiz.com/logo/Italy/nino-dangelo.png" group-title="Olaszország",NINO D'ANGELO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860276.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DARIO ARGENTO" tvg-logo="https://www.logolarimiz.com/logo/Italy/dario-argento.png" group-title="Olaszország",DARIO ARGENTO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860275.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WILL SMITH" tvg-logo="https://www.logolarimiz.com/logo/Italy/will-smith.png" group-title="Olaszország",WILL SMITH
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860274.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MORGAN FREEMAN" tvg-logo="https://www.logolarimiz.com/logo/Italy/morgan-freeman.png" group-title="Olaszország",MORGAN FREEMAN
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860273.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NICOLAS CAGE" tvg-logo="https://www.logolarimiz.com/logo/Italy/nicolas-cage.png" group-title="Olaszország",NICOLAS CAGE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860272.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JASON STATHAM" tvg-logo="https://www.logolarimiz.com/logo/Italy/jason-statham.png" group-title="Olaszország",JASON STATHAM
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860271.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JOHNNY DEPP" tvg-logo="https://www.logolarimiz.com/logo/Italy/johnny-depp.png" group-title="Olaszország",JOHNNY DEPP
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860270.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ANTHONY HOPKINS" tvg-logo="https://www.logolarimiz.com/logo/Italy/anthony-hopkins.png" group-title="Olaszország",ANTHONY HOPKINS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860269.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STEVEN SEAGAL" tvg-logo="https://www.logolarimiz.com/logo/Italy/steven-seagal.png" group-title="Olaszország",STEVEN SEAGAL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860268.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JEAN-CLAUDE VAN DAMME" tvg-logo="https://www.logolarimiz.com/logo/Italy/van-damme.png" group-title="Olaszország",JEAN-CLAUDE VAN DAMME
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860267.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ROBERT DE NIRO" tvg-logo="https://www.logolarimiz.com/logo/Italy/robert-de-niro.png" group-title="Olaszország",ROBERT DE NIRO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860266.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOM HANKS" tvg-logo="https://www.logolarimiz.com/logo/Italy/tom-hanks.png" group-title="Olaszország",TOM HANKS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860265.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOM CRUISE" tvg-logo="https://www.logolarimiz.com/logo/Italy/tom-cruise.png" group-title="Olaszország",TOM CRUISE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860264.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JOHN TRAVOLTA" tvg-logo="https://www.logolarimiz.com/logo/Italy/john-travolta.png" group-title="Olaszország",JOHN TRAVOLTA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860263.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AL PACINO" tvg-logo="https://www.logolarimiz.com/logo/Italy/al-pacino.png" group-title="Olaszország",AL PACINO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860262.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ROBIN WILLIAMS" tvg-logo="https://www.logolarimiz.com/logo/Italy/robin-williams.png" group-title="Olaszország",ROBIN WILLIAMS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860261.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BRUCE LEE" tvg-logo="https://www.logolarimiz.com/logo/Italy/bruce-lee.png" group-title="Olaszország",BRUCE LEE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860260.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ARNOLD SCHWARZENEGGER" tvg-logo="https://www.logolarimiz.com/logo/Italy/arnold-schwarzenegger.png" group-title="Olaszország",ARNOLD SCHWARZENEGGER
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860259.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BRAD PITT" tvg-logo="https://www.logolarimiz.com/logo/Italy/brad-pitt.png" group-title="Olaszország",BRAD PITT
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860258.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="KEANU REEVES" tvg-logo="https://www.logolarimiz.com/logo/Italy/keanu-reeves.png" group-title="Olaszország",KEANU REEVES
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860257.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="RAI YOYO UHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-yoyo.png" group-title="Olaszország",RAI YOYO UHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860256.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="RAI YOYO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-yoyo.png" group-title="Olaszország",RAI YOYO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860255.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="RAI GULP UHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-gulp.png" group-title="Olaszország",RAI GULP UHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860254.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="RAI GULP FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-gulp.png" group-title="Olaszország",RAI GULP FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860253.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="RAI GULP HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/rai-gulp.png" group-title="Olaszország",RAI GULP HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860252.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-name="CARTOON NETWORK FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cartoon-network.png" group-title="Olaszország",CARTOON NETWORK FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860251.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-name="CARTOON NETWORK HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cartoon-network.png" group-title="Olaszország",CARTOON NETWORK HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860250.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BOING PLUS" tvg-logo="https://www.logolarimiz.com/logo/Italy/boing-plus.png" group-title="Olaszország",BOING PLUS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860249.m3u8
+#EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/boing.png" group-title="Olaszország",BOING FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860248.m3u8
+#EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/boing.png" group-title="Olaszország",BOING HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860247.m3u8
+#EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://www.logolarimiz.com/logo/Italy/k2.png" group-title="Olaszország",K2
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860246.m3u8
+#EXTINF:-1 tvg-id="-frisbee-.it" tvg-name="FRISBEE" tvg-logo="https://www.logolarimiz.com/logo/Italy/frisbee.png" group-title="Olaszország",FRISBEE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860245.m3u8
+#EXTINF:-1 tvg-id="NickJr.it" tvg-name="NICK JUNIOR FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/nick-junior.png" group-title="Olaszország",NICK JUNIOR FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860244.m3u8
+#EXTINF:-1 tvg-id="NickJr.it" tvg-name="NICK JUNIOR HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/nick-junior.png" group-title="Olaszország",NICK JUNIOR HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860243.m3u8
+#EXTINF:-1 tvg-id="NickJr.it" tvg-name="NICK JUNIOR" tvg-logo="https://www.logolarimiz.com/logo/Italy/nick-junior.png" group-title="Olaszország",NICK JUNIOR
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860242.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="NICKELODEON FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/nickelodeon.png" group-title="Olaszország",NICKELODEON FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860241.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="NICKELODEON HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/nickelodeon.png" group-title="Olaszország",NICKELODEON HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860240.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon+1.it" tvg-name="NICKELODEON +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/nickelodeon.png" group-title="Olaszország",NICKELODEON +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860239.m3u8
+#EXTINF:-1 tvg-id="CARTOONITO.it" tvg-name="CARTOONITO FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cartoonito.png" group-title="Olaszország",CARTOONITO FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860238.m3u8
+#EXTINF:-1 tvg-id="CARTOONITO.it" tvg-name="CARTOONITO HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/cartoonito.png" group-title="Olaszország",CARTOONITO HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860237.m3u8
+#EXTINF:-1 tvg-id="DeAKids.it" tvg-name="DEA KIDS FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/dea-kids.png" group-title="Olaszország",DEA KIDS FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860236.m3u8
+#EXTINF:-1 tvg-id="DeAKids.it" tvg-name="DEA KIDS HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/dea-kids.png" group-title="Olaszország",DEA KIDS HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860235.m3u8
+#EXTINF:-1 tvg-id="DeAKids.it" tvg-name="DEA KIDS" tvg-logo="https://www.logolarimiz.com/logo/Italy/dea-kids.png" group-title="Olaszország",DEA KIDS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860234.m3u8
+#EXTINF:-1 tvg-id="DeAJunior.it" tvg-name="DEA JUNIOR FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/dea-junior.png" group-title="Olaszország",DEA JUNIOR FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860233.m3u8
+#EXTINF:-1 tvg-id="DeAJunior.it" tvg-name="DEA JUNIOR HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/dea-junior.png" group-title="Olaszország",DEA JUNIOR HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860232.m3u8
+#EXTINF:-1 tvg-id="Boomerang.it" tvg-name="BOOMERANG FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/boomerang.png" group-title="Olaszország",BOOMERANG FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860231.m3u8
+#EXTINF:-1 tvg-id="Boomerang.it" tvg-name="BOOMERANG HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/boomerang.png" group-title="Olaszország",BOOMERANG HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860230.m3u8
+#EXTINF:-1 tvg-id="Boomerang+1.it" tvg-name="BOOMERANG +1" tvg-logo="https://www.logolarimiz.com/logo/Italy/boomerang.png" group-title="Olaszország",BOOMERANG +1
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860229.m3u8
+#EXTINF:-1 tvg-id="Super!.it" tvg-name="SUPER" tvg-logo="https://www.logolarimiz.com/logo/Italy/super.png" group-title="Olaszország",SUPER
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860228.m3u8
+#EXTINF:-1 tvg-id="BabyTV.it" tvg-name="BABY TV FHD" tvg-logo="https://www.logolarimiz.com/logo/Italy/baby-tv.png" group-title="Olaszország",BABY TV FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860227.m3u8
+#EXTINF:-1 tvg-id="BabyTV.it" tvg-name="BABY TV HD" tvg-logo="https://www.logolarimiz.com/logo/Italy/baby-tv.png" group-title="Olaszország",BABY TV HD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860226.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MAN-GA" tvg-logo="https://www.logolarimiz.com/logo/Italy/man-ga.png" group-title="Olaszország",MAN-GA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860225.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MONDO TV KIDS" tvg-logo="https://www.logolarimiz.com/logo/Italy/mondo-tv-kids.png" group-title="Olaszország",MONDO TV KIDS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860224.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JUNIOR TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/junior-tv.png" group-title="Olaszország",JUNIOR TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860223.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BEJOY KIDS" tvg-logo="https://www.logolarimiz.com/logo/Italy/bejoy-kids.png" group-title="Olaszország",BEJOY KIDS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860222.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="2 FANTAGENITORI" tvg-logo="https://www.logolarimiz.com/logo/Italy/fantagenitori.png" group-title="Olaszország",2 FANTAGENITORI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860221.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="YU-GI-OH" tvg-logo="https://www.logolarimiz.com/logo/Italy/yu-gi-oh.png" group-title="Olaszország",YU-GI-OH
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860220.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PEPPA PIG" tvg-logo="https://www.logolarimiz.com/logo/Italy/peppa-pig.png" group-title="Olaszország",PEPPA PIG
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860219.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BING" tvg-logo="https://www.logolarimiz.com/logo/Italy/bing.png" group-title="Olaszország",BING
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860218.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MASHA E ORSO" tvg-logo="https://www.logolarimiz.com/logo/Italy/masha-e-orso.png" group-title="Olaszország",MASHA E ORSO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860217.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PJ MASKS" tvg-logo="https://www.logolarimiz.com/logo/Italy/pj-masks.png" group-title="Olaszország",PJ MASKS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860216.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOM E JERRY" tvg-logo="https://www.logolarimiz.com/logo/Italy/tom-e-jerry.png" group-title="Olaszország",TOM E JERRY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860215.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TARTARUGHE NINJA" tvg-logo="https://www.logolarimiz.com/logo/Italy/tartarughe-ninja.png" group-title="Olaszország",TARTARUGHE NINJA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860214.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LOONEY TUNES" tvg-logo="https://www.logolarimiz.com/logo/Italy/looney-tunes.png" group-title="Olaszország",LOONEY TUNES
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860213.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LEGO NINJAGO" tvg-logo="https://www.logolarimiz.com/logo/Italy/lego-ninjago.png" group-title="Olaszország",LEGO NINJAGO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860212.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LA CASA DI TOPOLINO" tvg-logo="https://www.logolarimiz.com/logo/Italy/casa-di-topolino.png" group-title="Olaszország",LA CASA DI TOPOLINO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860211.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="APE MAIA" tvg-logo="https://www.logolarimiz.com/logo/Italy/ape-maia.png" group-title="Olaszország",APE MAIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860210.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CIP & CIOP" tvg-logo="https://www.logolarimiz.com/logo/Italy/cip-ciop.png" group-title="Olaszország",CIP & CIOP
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860209.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CANDY CANDY" tvg-logo="https://www.logolarimiz.com/logo/Italy/candy-candy.png" group-title="Olaszország",CANDY CANDY
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860208.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POLLON" tvg-logo="https://www.logolarimiz.com/logo/Italy/pollon.png" group-title="Olaszország",POLLON
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860207.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CORPO UMANO" tvg-logo="https://www.logolarimiz.com/logo/Italy/corpo-umano.png" group-title="Olaszország",CORPO UMANO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860206.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HELLO SPANK" tvg-logo="https://www.logolarimiz.com/logo/Italy/hello-spank.png" group-title="Olaszország",HELLO SPANK
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860205.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PIPPI CALZELUNGHE" tvg-logo="https://www.logolarimiz.com/logo/Italy/pippi-calzelunghe.png" group-title="Olaszország",PIPPI CALZELUNGHE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860204.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BELLE E SEBASTIEN" tvg-logo="https://www.logolarimiz.com/logo/Italy/belle-e-sebastien.png" group-title="Olaszország",BELLE E SEBASTIEN
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860203.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ANNA DAI CAPELLI ROSSI" tvg-logo="https://www.logolarimiz.com/logo/Italy/anna-capelli-rossi.png" group-title="Olaszország",ANNA DAI CAPELLI ROSSI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860202.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WILLY IL COYOTE" tvg-logo="https://www.logolarimiz.com/logo/Italy/willy-coyote.png" group-title="Olaszország",WILLY IL COYOTE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860201.m3u8
+#EXTINF:-1 tvg-id="RTL1025.it" tvg-name="RTL-1205" tvg-logo="https://www.logolarimiz.com/logo/Italy/rtl-102-5.png" group-title="Olaszország",RTL-1205
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860200.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[66] RADIO 105 TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-105.png" group-title="Olaszország",[66] RADIO 105 TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860199.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[67] R101 TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/r101-tv.png" group-title="Olaszország",[67] R101 TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860198.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[68] BOM CHANNEL" tvg-logo="https://www.logolarimiz.com/logo/Italy/bom-channel.png" group-title="Olaszország",[68] BOM CHANNEL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860197.m3u8
+#EXTINF:-1 tvg-id="DeejayTV.it" tvg-name="[69] DEEJAY TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/deejay-tv.png" group-title="Olaszország",[69] DEEJAY TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860196.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-name="RADIO ITALIA TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-italia-tv.png" group-title="Olaszország",RADIO ITALIA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860195.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[233] RTL 102.5 NEWS" tvg-logo="https://www.logolarimiz.com/logo/Italy/rtl-102-5-news.png" group-title="Olaszország",[233] RTL 102.5 NEWS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860194.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[257] VIRGIN RADIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/virgin-radio.png" group-title="Olaszország",[257] VIRGIN RADIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860193.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[265] RDS SOCIAL TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/rds-social-tv.png" group-title="Olaszország",[265] RDS SOCIAL TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860192.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[266] RADIO ZETA" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-zeta.png" group-title="Olaszország",[266] RADIO ZETA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860191.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[713] RADIO CAPITAL TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-capital-tv.png" group-title="Olaszország",[713] RADIO CAPITAL TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860190.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[715] M2O TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/m2o-tv.png" group-title="Olaszország",[715] M2O TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860189.m3u8
+#EXTINF:-1 tvg-id="RadioMonteCarlo.it" tvg-name="[772] RADIO MONTECARLO TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-montecarlo-tv.png" group-title="Olaszország",[772] RADIO MONTECARLO TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860188.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO BRUNO TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-bruno-tv.png" group-title="Olaszország",RADIO BRUNO TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860187.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="KISS KISS" tvg-logo="https://www.logolarimiz.com/logo/Italy/kiss-kiss.png" group-title="Olaszország",KISS KISS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860186.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="KISS KISS NAPOLI" tvg-logo="https://www.logolarimiz.com/logo/Italy/kiss-kiss-napoli.png" group-title="Olaszország",KISS KISS NAPOLI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860185.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RDS 100% GRANDI SUCCESSI" tvg-logo="https://www.logolarimiz.com/logo/Italy/rds-100-grandi-successi.png" group-title="Olaszország",RDS 100% GRANDI SUCCESSI
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860184.m3u8
+#EXTINF:-1 tvg-id="RADIONORBATV.it" tvg-name="RADIO NORBA TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-norba-tv.png" group-title="Olaszország",RADIO NORBA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860183.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO TICINO  TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-ticino-tv.png" group-title="Olaszország",RADIO TICINO  TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860182.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTrendTv.it" tvg-name="RADIO ITALIA TREND" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-italia-trend.png" group-title="Olaszország",RADIO ITALIA TREND
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860181.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VIDEO ITALIA" tvg-logo="https://www.logolarimiz.com/logo/Italy/video-italia.png" group-title="Olaszország",VIDEO ITALIA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860180.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO TAORMINA FANS" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-taormina-fans.png" group-title="Olaszország",RADIO TAORMINA FANS
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860179.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="105" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-105.png" group-title="Olaszország",105
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860178.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO TAORMINA" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-taormina.png" group-title="Olaszország",RADIO TAORMINA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860177.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO STUDIO DELTA TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-studio-delta-tv.png" group-title="Olaszország",RADIO STUDIO DELTA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860176.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO PITER PAN" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-piterpan.png" group-title="Olaszország",RADIO PITER PAN
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860175.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO NUMBER ONE" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-number-one.png" group-title="Olaszország",RADIO NUMBER ONE
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860174.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO BIRIKINA TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-birikina-tv.png" group-title="Olaszország",RADIO BIRIKINA TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860173.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO TICINO" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-ticino.png" group-title="Olaszország",RADIO TICINO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860172.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="COMPANY TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/company-tv.png" group-title="Olaszország",COMPANY TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860171.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV MUSIC" tvg-logo="https://www.logolarimiz.com/logo/Italy/tv-music.png" group-title="Olaszország",TV MUSIC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860170.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RADIO FIRENZE VIOLA" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-firenze-viola.png" group-title="Olaszország",RADIO FIRENZE VIOLA
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860169.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TWM RADIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/twm-radio.png" group-title="Olaszország",TWM RADIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860168.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[MEDIASET] LO ZOO DI 105 TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/lo-zoo-di-105-tv.png" group-title="Olaszország",[MEDIASET] LO ZOO DI 105 TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860167.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[MEDIASET] R101TV" tvg-logo="https://www.logolarimiz.com/logo/Italy/r101-tv.png" group-title="Olaszország",[MEDIASET] R101TV
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860166.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[MEDIASET] RADIO 105" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-105.png" group-title="Olaszország",[MEDIASET] RADIO 105
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860165.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[MEDIASET] RMC" tvg-logo="https://www.logolarimiz.com/logo/Italy/radio-montecarlo-tv.png" group-title="Olaszország",[MEDIASET] RMC
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860164.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[MEDIASET] VIRGIN RADIO" tvg-logo="https://www.logolarimiz.com/logo/Italy/virgin-radio.png" group-title="Olaszország",[MEDIASET] VIRGIN RADIO
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/860163.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FOX|WILL SMITH  CHANNEL" tvg-logo="https://i.postimg.cc/PqBVMgyW/OIP.jpg" group-title="Olaszország",FOX|WILL SMITH  CHANNEL
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/643814.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FOX|X-MEN CHANNEL FHD" tvg-logo="https://i.postimg.cc/PJmtLxsD/xmen.png" group-title="Olaszország",FOX|X-MEN CHANNEL FHD
+http://glassx42.xyz:8080/live/3nVUMnu9Qv/unity12!/643809.m3u8
+
+
+
+
+
