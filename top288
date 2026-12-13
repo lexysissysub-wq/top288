@@ -346,44 +346,7 @@ https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u
 
 
 #EXTM3U
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1292020
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1292019
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1274770
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1274765
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1150171
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1095981
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1039871
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1024434
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1024111
-#EXTINF:-1 tvg-name="DE - MAINZ 05 - FREIBURG 14:30 CET" group-title="Németország",DE - MAINZ 05 - FREIBURG 14:30 CET
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1100768
-#EXTINF:-1 tvg-name="DE - HOFFENHEIM - BAYERN MÜNCHEN 16:30 CET" group-title="Németország",DE - HOFFENHEIM - BAYERN MÜNCHEN 16:30 CET
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1100767
-#EXTINF:-1 tvg-name="DE - WERDER BREMEN - BAYER LEVERKUSEN 18:30 CET" group-title="Németország",DE - WERDER BREMEN - BAYER LEVERKUSEN 18:30 CET
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1042307
-#EXTINF:-1 tvg-name="DE - NO MACTH" group-title="Németország",DE - NO MACTH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017985
-#EXTINF:-1 tvg-name="DE - NO MACTH" group-title="Németország",DE - NO MACTH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017984
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017983
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017982
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017980
-#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017981
-#EXTINF:-1 tvg-name="DE - PROMI BIG BROTHER FHD" group-title="Németország",DE - PROMI BIG BROTHER FHD
-http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1314916
+
 #EXTINF:-1 tvg-name="DE - DAS ERSTE 8K" group-title="Németország",DE - DAS ERSTE 8K
 http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1138855
 #EXTINF:-1 tvg-name="DE - DAS ERSTE 4K" group-title="Németország",DE - DAS ERSTE 4K
@@ -2990,7 +2953,44 @@ http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1434463
 http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1434464
 #EXTINF:-1 tvg-name="DE - THE MIDDLE HD" group-title="Németország",DE - THE MIDDLE HD
 http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1434465
-
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1292020
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1292019
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1274770
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1274765
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1150171
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1095981
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1039871
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1024434
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1024111
+#EXTINF:-1 tvg-name="DE - MAINZ 05 - FREIBURG 14:30 CET" group-title="Németország",DE - MAINZ 05 - FREIBURG 14:30 CET
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1100768
+#EXTINF:-1 tvg-name="DE - HOFFENHEIM - BAYERN MÜNCHEN 16:30 CET" group-title="Németország",DE - HOFFENHEIM - BAYERN MÜNCHEN 16:30 CET
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1100767
+#EXTINF:-1 tvg-name="DE - WERDER BREMEN - BAYER LEVERKUSEN 18:30 CET" group-title="Németország",DE - WERDER BREMEN - BAYER LEVERKUSEN 18:30 CET
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1042307
+#EXTINF:-1 tvg-name="DE - NO MACTH" group-title="Németország",DE - NO MACTH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017985
+#EXTINF:-1 tvg-name="DE - NO MACTH" group-title="Németország",DE - NO MACTH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017984
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017983
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017982
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017980
+#EXTINF:-1 tvg-name="DE - NO MATCH" group-title="Németország",DE - NO MATCH
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1017981
+#EXTINF:-1 tvg-name="DE - PROMI BIG BROTHER FHD" group-title="Németország",DE - PROMI BIG BROTHER FHD
+http://vca.easy747.com:80/320143F1568F7/OiA8fhiwbv/1314916
 
 
 
